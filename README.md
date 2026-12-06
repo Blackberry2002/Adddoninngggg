@@ -1,3 +1,11 @@
+# New: Mobile Companion v2
+
+**[Download the mobile companion edition](The_Knocker_Mobile_Companion_v2.mcaddon)** — compact phone dialogue, harmless obsessive affection, new conversations/stories, memory notebook, gifts, and optional non-graphic romantic teasing.
+
+Read the **[Companion guide](COMPANION_GUIDE.md)** for installation, settings, safety changes, and testing limitations. This is an offline scripted expansion, not AI. The original English translation remains available below, unchanged.
+
+---
+
 # The Knocker OBSSED — English text edition
 
 **Install:** [`The_Knocker_OBSSED_v1_English.mcaddon`](The_Knocker_OBSSED_v1_English.mcaddon)
