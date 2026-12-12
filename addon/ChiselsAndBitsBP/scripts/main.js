@@ -560,15 +560,29 @@ function doModTable(player, block, itemStack, heldId) {
 // In-game guide
 // ---------------------------------------------------------------------------
 const GUIDE_PAGES = [
-    ["Chisels & Bits", [
-        "This is a Bedrock port of the Java mod.",
+    ["Controls (phones too!)", [
+        "\u00a7fHow to use any item:\u00a7r",
         "",
-        "\u00a7fChisel\u00a7r + any chiselable block turns it into",
-        "a \u00a7fChiseled block\u00a7r that keeps the original",
-        "material, so oak stays oak and stone stays stone.",
+        "\u00a7ePHONE / TABLET:\u00a7r",
+        "Tap the block with the item selected.",
+        "The game would normally mine it, but our",
+        "tools stop the break and do the action.",
         "",
-        "Hit a Chiseled block with the chisel again",
-        "to trim it into a slab shape and collect a bit.",
+        "\u00a7ePC / CONTROLLER:\u00a7r",
+        "Right-click (use) the block.",
+        "",
+        "\u00a7eNeed to actually mine?\u00a7r",
+        "Sneak + tap. Sneaking is never hijacked.",
+    ]],
+    ["Chiseling", [
+        "\u00a7fChisel\u00a7r + any chiselable block turns it",
+        "into a \u00a7fChiseled block\u00a7r that keeps the",
+        "original material: oak stays oak,",
+        "stone stays stone.",
+        "",
+        "Chisel a Chiseled block again to trim it",
+        "through slab shapes and collect a bit",
+        "each time.",
     ]],
     ["Bit Saws", [
         "\u00a7fBit Saw\u00a7r on a Chiseled block turns it",
@@ -654,68 +668,129 @@ function openGuide(player, pageIndex = 0) {
 }
 
 // ---------------------------------------------------------------------------
-// Interaction routing — decide + cancel here, act on the next tick.
+// One place that maps "player holding X on block Y" to an action.
+// Shared by every entry point below, so phone taps, long-presses, controller
+// use and PC right-clicks all end up doing exactly the same thing.
 // ---------------------------------------------------------------------------
-world.beforeEvents.playerInteractWithBlock.subscribe((event) => {
-    const { player, block, itemStack } = event;
-    if (!player || !block) return;
+function resolveAction(player, block, itemStack) {
     const held = itemStack ? itemStack.typeId : "minecraft:air";
     const machine = block.typeId;
-    // Our machines also react to *vanilla* items (a block deposits bits, a bit
-    // stack withdraws one), so the early-out has to consider both sides.
     const ourItem = held.startsWith(`${NS}:`);
     const ourBlock = machine.startsWith(`${NS}:`);
-    if (!ourItem && !ourBlock) return;
+    if (!ourItem && !ourBlock) return null;
 
-    let action = null;
-    if (machine === `${NS}:bit_storage`) {
-        action = (p) => doBitStorage(p, block, itemStack, held);
-    } else if (machine === `${NS}:chiseled_printer`) {
-        action = (p) => doPrinter(p, block, itemStack, held);
-    } else if (machine === `${NS}:pattern_scanner`) {
-        action = (p) => doScanner(p, block);
-    } else if (machine === `${NS}:modification_table`) {
-        action = (p) => doModTable(p, block, itemStack, held);
-    } else if (held.startsWith(`${NS}:chisel_`)) {
-        action = (p) => doChisel(p, block, held);
-    } else if (held.startsWith(`${NS}:bitsaw_`)) {
-        action = (p) => doSaw(p, block, held);
-    } else if (held.startsWith(`${NS}:bit_`) && held !== `${NS}:bit_bag`) {
-        action = (p) => doPlaceBit(p, block, held);
-    } else if (held === `${NS}:bit_bag`) {
-        action = (p) => doBag(p, block);
-    } else if (held === `${NS}:wrench` || held === `${NS}:wrench_wood`) {
-        action = (p) => doWrench(p, block);
-    } else if (held === `${NS}:tape_measure`) {
-        action = (p) => doTape(p, block);
-    } else if (held === `${NS}:magnifying_glass` || held === `${NS}:monocle`) {
-        action = (p) => doInspect(p, block);
-    } else if (held === `${NS}:quill`) {
-        action = (p) => doQuill(p, block);
-    } else if (held === `${NS}:pattern_single_use` || held === `${NS}:pattern_multi_use`) {
-        action = (p) => doPattern(p, block, itemStack, held);
-    } else if (held === `${NS}:positiveprint` || held === `${NS}:negativeprint`
+    if (machine === `${NS}:bit_storage`) return (p) => doBitStorage(p, block, itemStack, held);
+    if (machine === `${NS}:chiseled_printer`) return (p) => doPrinter(p, block, itemStack, held);
+    if (machine === `${NS}:pattern_scanner`) return (p) => doScanner(p, block);
+    if (machine === `${NS}:modification_table`) return (p) => doModTable(p, block, itemStack, held);
+
+    if (held.startsWith(`${NS}:chisel_`)) return (p) => doChisel(p, block, held);
+    if (held.startsWith(`${NS}:bitsaw_`)) return (p) => doSaw(p, block, held);
+    if (held.startsWith(`${NS}:bit_`) && held !== `${NS}:bit_bag`) return (p) => doPlaceBit(p, block, held);
+    if (held === `${NS}:bit_bag`) return (p) => doBag(p, block);
+    if (held === `${NS}:wrench` || held === `${NS}:wrench_wood`) return (p) => doWrench(p, block);
+    if (held === `${NS}:tape_measure`) return (p) => doTape(p, block);
+    if (held === `${NS}:magnifying_glass` || held === `${NS}:monocle`) return (p) => doInspect(p, block);
+    if (held === `${NS}:quill`) return (p) => doQuill(p, block);
+    if (held === `${NS}:guide`) return (p) => openGuide(p, 0);
+    if (held === `${NS}:pattern_single_use` || held === `${NS}:pattern_multi_use`) {
+        return (p) => doPattern(p, block, itemStack, held);
+    }
+    if (held === `${NS}:positiveprint` || held === `${NS}:negativeprint`
         || held === `${NS}:mirrorprint`) {
-        action = (p) => doPrint(p, block, itemStack, held);
-    } else if (held === `${NS}:sealant`) {
-        action = (p) => doConvertPattern(p, `${NS}:pattern_single_use`,
+        return (p) => doPrint(p, block, itemStack, held);
+    }
+    if (held === `${NS}:sealant`) {
+        return (p) => doConvertPattern(p, `${NS}:pattern_single_use`,
             `${NS}:pattern_multi_use`, "sealed");
-    } else if (held === `${NS}:guide`) {
-        action = (p) => openGuide(p, 0);
-    } else if (held === `${NS}:unseal`) {
-        action = (p) => doConvertPattern(p, `${NS}:pattern_multi_use`,
+    }
+    if (held === `${NS}:unseal`) {
+        return (p) => doConvertPattern(p, `${NS}:pattern_multi_use`,
             `${NS}:pattern_single_use`, "unsealed");
     }
+    return null;
+}
 
+function runAction(player, action, source) {
     if (!action) return;
-    event.cancel = true;
     system.run(() => {
         try {
             action(player);
         } catch (error) {
-            console.warn(`Chisels & Bits: ${error} ${error && error.stack ? error.stack : ""}`);
+            console.warn(`Chisels & Bits (${source}): ${error} ` +
+                `${error && error.stack ? error.stack : ""}`);
         }
     });
+}
+
+// ---------------------------------------------------------------------------
+// Mobile: tapping a block MINES it, so this is the main way to chisel on a
+// phone. Break events on our tools are cancelled and turned into an action.
+// ---------------------------------------------------------------------------
+const CHISEL_LIKE = new Set(["chisel_", "bitsaw_", "bit_", "wrench", "tape_measure",
+    "magnifying_glass", "monocle", "quill", "pattern_", "positiveprint", "negativeprint",
+    "mirrorprint", "sealant", "unseal", "guide"]);
+
+function isOurTool(typeId) {
+    if (!typeId || !typeId.startsWith(`${NS}:`)) return false;
+    const short = typeId.slice(NS.length + 1);
+    for (const prefix of CHISEL_LIKE) {
+        if (short === prefix || short.startsWith(prefix)) return true;
+    }
+    return false;
+}
+
+world.beforeEvents.playerBreakBlock.subscribe((event) => {
+    const { player, block, itemStack } = event;
+    if (!player || !block) return;
+    const held = itemStack ? itemStack.typeId : "";
+    // Manual override: sneak while tapping still breaks the block for real.
+    if (player.isSneaking) return;
+    if (!isOurTool(held)) return;
+    const action = resolveAction(player, block, itemStack);
+    if (!action) return;
+    event.cancel = true;
+    runAction(player, action, "tap");
+});
+
+// ---------------------------------------------------------------------------
+// Long-press / right-click / controller "use": raycast to the targeted block.
+// ---------------------------------------------------------------------------
+world.beforeEvents.itemUse.subscribe((event) => {
+    const player = event.source;
+    if (!player) return;
+    const held = event.itemStack ? event.itemStack.typeId : "";
+    if (!isOurTool(held)) return;
+    const hit = player.getBlockFromRay(
+        player.getHeadLocation(), player.getViewDirection(),
+        { maxDistance: 8, includeLiquidBlocks: true, includePassableBlocks: false });
+    if (!hit || !hit.block) {
+        // Aiming at nothing counts as using the item itself (open the bag/guide).
+        const selfAction = resolveAction(player, { typeId: "minecraft:air", location: null,
+            permutation: { getState: () => undefined, withState: function () { return this; } } },
+            event.itemStack);
+        if (selfAction && (held === `${NS}:bit_bag` || held === `${NS}:guide`)) {
+            event.cancel = true;
+            runAction(player, selfAction, "itemUse");
+        }
+        return;
+    }
+    const action = resolveAction(player, hit.block, event.itemStack);
+    if (!action) return;
+    event.cancel = true;
+    runAction(player, action, "itemUse");
+});
+
+// ---------------------------------------------------------------------------
+// PC / controller: right-click directly on a block.
+// ---------------------------------------------------------------------------
+world.beforeEvents.playerInteractWithBlock.subscribe((event) => {
+    const { player, block, itemStack } = event;
+    if (!player || !block) return;
+    const action = resolveAction(player, block, itemStack);
+    if (!action) return;
+    event.cancel = true;
+    runAction(player, action, "interact");
 });
 
 // ---------------------------------------------------------------------------

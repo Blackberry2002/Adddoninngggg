@@ -3,7 +3,7 @@
   "header": {
     "name": "Chisels & Bits RP",
     "description": "Resources for the Chisels & Bits Bedrock port.",
-    "uuid": "0b10984c-ff4a-4fb8-bb52-ca608d2ce3e7",
+    "uuid": "a3735957-43bb-4fcc-b362-55111c79c3e9",
     "version": [
       1,
       0,
@@ -18,7 +18,7 @@
   "modules": [
     {
       "type": "resources",
-      "uuid": "a1e0902b-9798-4010-b2b1-2ae959fd2a1d",
+      "uuid": "f1c20361-3233-4531-a427-fc41fa7b892c",
       "version": [
         1,
         0,

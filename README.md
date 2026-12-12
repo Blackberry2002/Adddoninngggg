@@ -30,7 +30,19 @@ Items are grouped the way the Java mod organises them, in custom collapsible gro
 | Equipment | **Chisels & Bits Tools** | 5 chisels, 5 bit saws, wrench, wooden wrench, tape measure, magnifying glass, monocle, quill |
 | Items | **Chisels & Bits Items** | 16 bits, bit bag, patterns, prints, sealant, sealant remover, guide |
 
-## How to play
+## Controls (read this first on a phone)
+
+On mobile, **tapping a block mines it** — so the addon intercepts the break instead:
+
+| Device | How to use any Chisels & Bits item |
+| --- | --- |
+| **Phone / tablet** | Select the item, **tap the block**. The break is cancelled and the action runs. |
+| **PC / controller** | **Right-click** (use) the block. |
+| **Need to actually mine?** | **Sneak + tap.** Sneaking is never hijacked, so you can still break anything. |
+
+This applies to every tool, so there is no separate "interact" button to hunt for on
+a touchscreen. If a tap does nothing, you are aiming at a block that cannot be
+chiseled — the action bar tells you why.
 
 Hold the **Chisels & Bits Guide** and tap any block to page through the built-in
 manual. The short version:

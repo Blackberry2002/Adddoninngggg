@@ -3,7 +3,7 @@
   "header": {
     "name": "Chisels & Bits BP",
     "description": "Bedrock port of the Chisels & Bits Java mod (Forge 1.20.1).",
-    "uuid": "270be789-b254-4a25-be37-336b8bb47cbd",
+    "uuid": "5b9e62d3-7f40-4871-a3da-135260d961bf",
     "version": [
       1,
       0,
@@ -18,7 +18,7 @@
   "modules": [
     {
       "type": "data",
-      "uuid": "066a1ed0-fcd3-40b6-9cfc-4c559205d8db",
+      "uuid": "5ca5e578-22c5-4816-85cf-658a5f17c5fc",
       "version": [
         1,
         0,
@@ -29,7 +29,7 @@
       "type": "script",
       "language": "javascript",
       "entry": "scripts/main.js",
-      "uuid": "eddd54aa-047b-4647-b505-c4718deb930e",
+      "uuid": "3e7994ae-cb98-44bb-8659-01d7fb503ae1",
       "version": [
         1,
         0,

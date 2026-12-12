@@ -366,7 +366,96 @@ const { CATEGORIES, MATERIAL_LIST } = await import("../../addon/ChiselsAndBitsBP
     check("guide changes nothing", block.typeId === "minecraft:stone");
 }
 
-// 21. no handler throws
+// 21. MOBILE: tapping a block with the chisel mines it normally, so the
+// break handler must cancel the break and chisel instead.
+{
+    const p = new Player();
+    hold(p, "chiselsandbits:chisel_iron");
+    const block = new Block("minecraft:stone");
+    const ev = { player: p, block, itemStack: p.container.getItem(0), cancel: false };
+    for (const fn of _handlers.break) fn(ev);
+    check("mobile tap chisels the block",
+        block.typeId === "chiselsandbits:chiseled_rock", block.typeId);
+    check("mobile tap cancels the break", ev.cancel === true);
+}
+
+// 22. MOBILE: sneaking while tapping still breaks the block for real
+{
+    const p = new Player();
+    p.isSneaking = true;
+    hold(p, "chiselsandbits:chisel_iron");
+    const block = new Block("minecraft:stone");
+    const ev = { player: p, block, itemStack: p.container.getItem(0), cancel: false };
+    for (const fn of _handlers.break) fn(ev);
+    check("sneak-tap breaks normally", ev.cancel === false && block.typeId === "minecraft:stone",
+        `${ev.cancel}/${block.typeId}`);
+}
+
+// 23. MOBILE: plain hand still breaks chiseled blocks (no tool, no hijack)
+{
+    const p = new Player();
+    hold(p, "minecraft:iron_pickaxe");
+    const block = new Block("chiselsandbits:chiseled_rock");
+    const ev = { player: p, block, itemStack: p.container.getItem(0), cancel: false };
+    for (const fn of _handlers.break) fn(ev);
+    check("pickaxe is not hijacked", ev.cancel === false);
+}
+
+// 24. MOBILE: long-press (itemUse) raycasts to the block and chisels it
+{
+    const p = new Player();
+    hold(p, "chiselsandbits:chisel_iron");
+    const target = new Block("minecraft:oak_planks");
+    p.getHeadLocation = () => ({ x: 0, y: 1, z: 0 });
+    p.getViewDirection = () => ({ x: 0, y: 0, z: 1 });
+    p.getBlockFromRay = () => ({ block: target });
+    const ev = { source: p, itemStack: p.container.getItem(0), cancel: false };
+    for (const fn of _handlers.itemUse) fn(ev);
+    check("long-press chisels via raycast",
+        target.typeId === "chiselsandbits:chiseled_wood", target.typeId);
+    check("long-press is cancelled", ev.cancel === true);
+}
+
+// 25. MOBILE: long-press with the bit saw saws instead of mining
+{
+    const p = new Player();
+    hold(p, "chiselsandbits:bitsaw_iron");
+    const target = new Block("chiselsandbits:chiseled_wood");
+    target.setPermutation(target.permutation.withState("chiselsandbits:material",
+        MATERIAL_LIST.wood.indexOf("minecraft:birch_planks")));
+    p.getHeadLocation = () => ({ x: 0, y: 1, z: 0 });
+    p.getViewDirection = () => ({ x: 0, y: 0, z: 1 });
+    p.getBlockFromRay = () => ({ block: target });
+    const ev = { source: p, itemStack: p.container.getItem(0), cancel: false };
+    for (const fn of _handlers.itemUse) fn(ev);
+    check("long-press saw restores material", target.typeId === "minecraft:birch_planks",
+        target.typeId);
+}
+
+// 26. MOBILE: bag opens when long-pressed at the sky
+{
+    const p = new Player();
+    hold(p, "chiselsandbits:bit_bag");
+    p.getHeadLocation = () => ({ x: 0, y: 1, z: 0 });
+    p.getViewDirection = () => ({ x: 0, y: 0, z: 1 });
+    p.getBlockFromRay = () => undefined;
+    const ev = { source: p, itemStack: p.container.getItem(0), cancel: false };
+    for (const fn of _handlers.itemUse) fn(ev);
+    check("bag opens from the air", ev.cancel === true);
+}
+
+// 27. PC right-click still works and is not double-fired with tap
+{
+    const p = new Player();
+    hold(p, "chiselsandbits:chisel_iron");
+    const block = new Block("minecraft:stone");
+    const ev = interact(p, block);
+    check("PC right-click still chisels",
+        block.typeId === "chiselsandbits:chiseled_rock", block.typeId);
+    check("PC right-click cancels", ev.cancel === true);
+}
+
+// 28. no handler throws
 check("handler count", _handlers.before.length === 1, String(_handlers.before.length));
 
 // ---- report ---------------------------------------------------------------

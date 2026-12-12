@@ -15,11 +15,13 @@ export class ItemStack {
     clone() { return this; }
 }
 
-export const _handlers = { before: [], spawn: [] };
+export const _handlers = { before: [], spawn: [], break: [], itemUse: [] };
 
 export const world = {
     beforeEvents: {
         playerInteractWithBlock: { subscribe: (fn) => _handlers.before.push(fn) },
+        playerBreakBlock: { subscribe: (fn) => _handlers.break.push(fn) },
+        itemUse: { subscribe: (fn) => _handlers.itemUse.push(fn) },
     },
     afterEvents: {
         playerSpawn: { subscribe: (fn) => _handlers.spawn.push(fn) },
