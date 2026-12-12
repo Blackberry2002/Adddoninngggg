@@ -1,0 +1,25 @@
+{
+  "format_version": "1.12",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "chiselsandbits:bitsaw_stone"
+    },
+    "pattern": [
+      "M",
+      "M",
+      "S"
+    ],
+    "key": {
+      "M": {
+        "item": "minecraft:cobblestone"
+      },
+      "S": {
+        "item": "minecraft:stick"
+      }
+    },
+    "result": {
+      "item": "chiselsandbits:bitsaw_stone",
+      "count": 1
+    }
+  }
+}

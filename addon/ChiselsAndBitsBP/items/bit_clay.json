@@ -1,0 +1,19 @@
+{
+  "format_version": "1.21.60",
+  "minecraft:item": {
+    "description": {
+      "identifier": "chiselsandbits:bit_clay",
+      "menu_category": {
+        "category": "items",
+        "group": "chiselsandbits:itemGroup.name.chiselsandbits_items"
+      }
+    },
+    "components": {
+      "minecraft:icon": "chiselsandbits:bit_clay",
+      "minecraft:display_name": {
+        "value": "Clay Bit"
+      },
+      "minecraft:max_stack_size": 64
+    }
+  }
+}

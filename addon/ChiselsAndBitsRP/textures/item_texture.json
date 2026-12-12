@@ -1,0 +1,129 @@
+{
+  "resource_pack_name": "Chisels & Bits RP",
+  "texture_name": "atlas.items",
+  "texture_data": {
+    "chiselsandbits:chisel_stone": {
+      "textures": "textures/items/chisel_stone"
+    },
+    "chiselsandbits:chisel_iron": {
+      "textures": "textures/items/chisel_iron"
+    },
+    "chiselsandbits:chisel_gold": {
+      "textures": "textures/items/chisel_gold"
+    },
+    "chiselsandbits:chisel_diamond": {
+      "textures": "textures/items/chisel_diamond"
+    },
+    "chiselsandbits:chisel_netherite": {
+      "textures": "textures/items/chisel_netherite"
+    },
+    "chiselsandbits:bitsaw_stone": {
+      "textures": "textures/items/bitsaw_stone"
+    },
+    "chiselsandbits:bitsaw_iron": {
+      "textures": "textures/items/bitsaw_iron"
+    },
+    "chiselsandbits:bitsaw_gold": {
+      "textures": "textures/items/bitsaw_gold"
+    },
+    "chiselsandbits:bitsaw_diamond": {
+      "textures": "textures/items/bitsaw_diamond"
+    },
+    "chiselsandbits:bitsaw_netherite": {
+      "textures": "textures/items/bitsaw_netherite"
+    },
+    "chiselsandbits:wrench": {
+      "textures": "textures/items/wrench"
+    },
+    "chiselsandbits:wrench_wood": {
+      "textures": "textures/items/wrench_wood"
+    },
+    "chiselsandbits:tape_measure": {
+      "textures": "textures/items/tape_measure"
+    },
+    "chiselsandbits:magnifying_glass": {
+      "textures": "textures/items/magnifying_glass"
+    },
+    "chiselsandbits:monocle": {
+      "textures": "textures/items/monocle"
+    },
+    "chiselsandbits:quill": {
+      "textures": "textures/items/quill"
+    },
+    "chiselsandbits:bit_wood": {
+      "textures": "textures/items/bit_wood"
+    },
+    "chiselsandbits:bit_rock": {
+      "textures": "textures/items/bit_rock"
+    },
+    "chiselsandbits:bit_iron": {
+      "textures": "textures/items/bit_iron"
+    },
+    "chiselsandbits:bit_cloth": {
+      "textures": "textures/items/bit_cloth"
+    },
+    "chiselsandbits:bit_glass": {
+      "textures": "textures/items/bit_glass"
+    },
+    "chiselsandbits:bit_ice": {
+      "textures": "textures/items/bit_ice"
+    },
+    "chiselsandbits:bit_packed_ice": {
+      "textures": "textures/items/bit_packed_ice"
+    },
+    "chiselsandbits:bit_clay": {
+      "textures": "textures/items/bit_clay"
+    },
+    "chiselsandbits:bit_sand": {
+      "textures": "textures/items/bit_sand"
+    },
+    "chiselsandbits:bit_ground": {
+      "textures": "textures/items/bit_ground"
+    },
+    "chiselsandbits:bit_grass": {
+      "textures": "textures/items/bit_grass"
+    },
+    "chiselsandbits:bit_snow": {
+      "textures": "textures/items/bit_snow"
+    },
+    "chiselsandbits:bit_fluid": {
+      "textures": "textures/items/bit_fluid"
+    },
+    "chiselsandbits:bit_leaves": {
+      "textures": "textures/items/bit_leaves"
+    },
+    "chiselsandbits:bit_resin": {
+      "textures": "textures/items/bit_resin"
+    },
+    "chiselsandbits:bit_nether_wood": {
+      "textures": "textures/items/bit_nether_wood"
+    },
+    "chiselsandbits:bit_bag": {
+      "textures": "textures/items/bit_bag"
+    },
+    "chiselsandbits:pattern_single_use": {
+      "textures": "textures/items/pattern_single_use"
+    },
+    "chiselsandbits:pattern_multi_use": {
+      "textures": "textures/items/pattern_multi_use"
+    },
+    "chiselsandbits:positiveprint": {
+      "textures": "textures/items/positiveprint"
+    },
+    "chiselsandbits:negativeprint": {
+      "textures": "textures/items/negativeprint"
+    },
+    "chiselsandbits:mirrorprint": {
+      "textures": "textures/items/mirrorprint"
+    },
+    "chiselsandbits:sealant": {
+      "textures": "textures/items/sealant"
+    },
+    "chiselsandbits:unseal": {
+      "textures": "textures/items/unseal"
+    },
+    "chiselsandbits:guide": {
+      "textures": "textures/items/guide"
+    }
+  }
+}

@@ -1,0 +1,107 @@
+{
+  "format_version": "1.21.60",
+  "minecraft:crafting_items_catalog": {
+    "categories": [
+      {
+        "category_name": "construction",
+        "groups": [
+          {
+            "group_identifier": {
+              "icon": "chiselsandbits:chiseled_wood",
+              "name": "chiselsandbits:itemGroup.name.chiselsandbits_blocks"
+            },
+            "items": [
+              "chiselsandbits:chiseled_wood",
+              "chiselsandbits:chiseled_rock",
+              "chiselsandbits:chiseled_iron",
+              "chiselsandbits:chiseled_cloth",
+              "chiselsandbits:chiseled_glass",
+              "chiselsandbits:chiseled_ice",
+              "chiselsandbits:chiseled_packed_ice",
+              "chiselsandbits:chiseled_clay",
+              "chiselsandbits:chiseled_sand",
+              "chiselsandbits:chiseled_ground",
+              "chiselsandbits:chiseled_grass",
+              "chiselsandbits:chiseled_snow",
+              "chiselsandbits:chiseled_fluid",
+              "chiselsandbits:chiseled_leaves",
+              "chiselsandbits:chiseled_resin",
+              "chiselsandbits:chiseled_nether_wood",
+              "chiselsandbits:bit_storage",
+              "chiselsandbits:chiseled_printer",
+              "chiselsandbits:pattern_scanner",
+              "chiselsandbits:modification_table"
+            ]
+          }
+        ]
+      },
+      {
+        "category_name": "equipment",
+        "groups": [
+          {
+            "group_identifier": {
+              "icon": "chiselsandbits:chisel_iron",
+              "name": "chiselsandbits:itemGroup.name.chiselsandbits_tools"
+            },
+            "items": [
+              "chiselsandbits:chisel_stone",
+              "chiselsandbits:chisel_iron",
+              "chiselsandbits:chisel_gold",
+              "chiselsandbits:chisel_diamond",
+              "chiselsandbits:chisel_netherite",
+              "chiselsandbits:bitsaw_stone",
+              "chiselsandbits:bitsaw_iron",
+              "chiselsandbits:bitsaw_gold",
+              "chiselsandbits:bitsaw_diamond",
+              "chiselsandbits:bitsaw_netherite",
+              "chiselsandbits:wrench",
+              "chiselsandbits:wrench_wood",
+              "chiselsandbits:tape_measure",
+              "chiselsandbits:magnifying_glass",
+              "chiselsandbits:monocle",
+              "chiselsandbits:quill"
+            ]
+          }
+        ]
+      },
+      {
+        "category_name": "items",
+        "groups": [
+          {
+            "group_identifier": {
+              "icon": "chiselsandbits:bit_bag",
+              "name": "chiselsandbits:itemGroup.name.chiselsandbits_items"
+            },
+            "items": [
+              "chiselsandbits:bit_wood",
+              "chiselsandbits:bit_rock",
+              "chiselsandbits:bit_iron",
+              "chiselsandbits:bit_cloth",
+              "chiselsandbits:bit_glass",
+              "chiselsandbits:bit_ice",
+              "chiselsandbits:bit_packed_ice",
+              "chiselsandbits:bit_clay",
+              "chiselsandbits:bit_sand",
+              "chiselsandbits:bit_ground",
+              "chiselsandbits:bit_grass",
+              "chiselsandbits:bit_snow",
+              "chiselsandbits:bit_fluid",
+              "chiselsandbits:bit_leaves",
+              "chiselsandbits:bit_resin",
+              "chiselsandbits:bit_nether_wood",
+              "chiselsandbits:bit_bag",
+              "chiselsandbits:pattern_single_use",
+              "chiselsandbits:pattern_multi_use",
+              "chiselsandbits:positiveprint",
+              "chiselsandbits:negativeprint",
+              "chiselsandbits:mirrorprint",
+              "chiselsandbits:sealant",
+              "chiselsandbits:unseal",
+              "chiselsandbits:guide"
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

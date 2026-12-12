@@ -1,0 +1,17 @@
+{
+  "format_version": "1.12",
+  "minecraft:recipe_shapeless": {
+    "description": {
+      "identifier": "chiselsandbits:unseal"
+    },
+    "ingredients": [
+      {
+        "item": "minecraft:bucket"
+      }
+    ],
+    "result": {
+      "item": "chiselsandbits:unseal",
+      "count": 1
+    }
+  }
+}

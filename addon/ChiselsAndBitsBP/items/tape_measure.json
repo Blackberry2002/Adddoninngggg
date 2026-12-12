@@ -1,0 +1,20 @@
+{
+  "format_version": "1.21.60",
+  "minecraft:item": {
+    "description": {
+      "identifier": "chiselsandbits:tape_measure",
+      "menu_category": {
+        "category": "equipment",
+        "group": "chiselsandbits:itemGroup.name.chiselsandbits_tools"
+      }
+    },
+    "components": {
+      "minecraft:icon": "chiselsandbits:tape_measure",
+      "minecraft:display_name": {
+        "value": "Tape Measure"
+      },
+      "minecraft:max_stack_size": 1,
+      "minecraft:hand_equipped": true
+    }
+  }
+}

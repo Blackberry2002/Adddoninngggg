@@ -1,0 +1,20 @@
+{
+  "format_version": "1.12",
+  "minecraft:recipe_shapeless": {
+    "description": {
+      "identifier": "chiselsandbits:pattern_single_use"
+    },
+    "ingredients": [
+      {
+        "item": "minecraft:paper"
+      },
+      {
+        "item": "chiselsandbits:quill"
+      }
+    ],
+    "result": {
+      "item": "chiselsandbits:pattern_single_use",
+      "count": 1
+    }
+  }
+}

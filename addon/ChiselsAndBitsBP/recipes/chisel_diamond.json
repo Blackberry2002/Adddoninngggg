@@ -1,0 +1,24 @@
+{
+  "format_version": "1.12",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "chiselsandbits:chisel_diamond"
+    },
+    "pattern": [
+      "M",
+      "S"
+    ],
+    "key": {
+      "M": {
+        "item": "minecraft:diamond"
+      },
+      "S": {
+        "item": "minecraft:stick"
+      }
+    },
+    "result": {
+      "item": "chiselsandbits:chisel_diamond",
+      "count": 1
+    }
+  }
+}

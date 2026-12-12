@@ -1,0 +1,20 @@
+{
+  "format_version": "1.12",
+  "minecraft:recipe_shapeless": {
+    "description": {
+      "identifier": "chiselsandbits:negativeprint"
+    },
+    "ingredients": [
+      {
+        "item": "minecraft:paper"
+      },
+      {
+        "item": "chiselsandbits:quill"
+      }
+    ],
+    "result": {
+      "item": "chiselsandbits:negativeprint",
+      "count": 1
+    }
+  }
+}

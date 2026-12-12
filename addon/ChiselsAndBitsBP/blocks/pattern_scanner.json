@@ -1,0 +1,33 @@
+{
+  "format_version": "1.21.0",
+  "minecraft:block": {
+    "description": {
+      "identifier": "chiselsandbits:pattern_scanner",
+      "menu_category": {
+        "category": "construction",
+        "group": "chiselsandbits:itemGroup.name.chiselsandbits_blocks"
+      }
+    },
+    "components": {
+      "minecraft:geometry": "geometry.pattern_scanner",
+      "minecraft:material_instances": {
+        "*": {
+          "texture": "chiselsandbits:pattern_scanner",
+          "render_method": "opaque"
+        }
+      },
+      "minecraft:destructible_by_mining": {
+        "base_time_to_destroy": 2.0
+      },
+      "minecraft:destructible_by_explosion": {
+        "explosion_resistance": 3
+      },
+      "minecraft:map_color": "#7fb8e8",
+      "minecraft:light_dampening": 15,
+      "minecraft:loot": "loot_tables/blocks/pattern_scanner.json",
+      "minecraft:sound": {
+        "sound": "stone"
+      }
+    }
+  }
+}

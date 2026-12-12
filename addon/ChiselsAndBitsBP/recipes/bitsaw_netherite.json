@@ -1,0 +1,25 @@
+{
+  "format_version": "1.12",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "chiselsandbits:bitsaw_netherite"
+    },
+    "pattern": [
+      "M",
+      "M",
+      "S"
+    ],
+    "key": {
+      "M": {
+        "item": "minecraft:netherite_ingot"
+      },
+      "S": {
+        "item": "minecraft:stick"
+      }
+    },
+    "result": {
+      "item": "chiselsandbits:bitsaw_netherite",
+      "count": 1
+    }
+  }
+}

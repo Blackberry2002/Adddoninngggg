@@ -1,0 +1,594 @@
+{
+  "resource_pack_name": "Chisels & Bits RP",
+  "texture_name": "atlas.terrain",
+  "texture_data": {
+    "chiselsandbits:acacia_leaves": {
+      "textures": "acacia_leaves"
+    },
+    "chiselsandbits:acacia_log_side": {
+      "textures": "acacia_log_side"
+    },
+    "chiselsandbits:acacia_log_top": {
+      "textures": "acacia_log_top"
+    },
+    "chiselsandbits:acacia_planks": {
+      "textures": "acacia_planks"
+    },
+    "chiselsandbits:andesite": {
+      "textures": "andesite"
+    },
+    "chiselsandbits:azalea_leaves": {
+      "textures": "azalea_leaves"
+    },
+    "chiselsandbits:azalea_leaves_flowered": {
+      "textures": "azalea_leaves_flowered"
+    },
+    "chiselsandbits:bamboo_planks": {
+      "textures": "bamboo_planks"
+    },
+    "chiselsandbits:big_oak_leaves": {
+      "textures": "big_oak_leaves"
+    },
+    "chiselsandbits:birch_leaves": {
+      "textures": "birch_leaves"
+    },
+    "chiselsandbits:birch_log_side": {
+      "textures": "birch_log_side"
+    },
+    "chiselsandbits:birch_log_top": {
+      "textures": "birch_log_top"
+    },
+    "chiselsandbits:birch_planks": {
+      "textures": "birch_planks"
+    },
+    "chiselsandbits:black_concrete": {
+      "textures": "black_concrete"
+    },
+    "chiselsandbits:black_glazed_terracotta": {
+      "textures": "black_glazed_terracotta"
+    },
+    "chiselsandbits:black_terracotta": {
+      "textures": "black_terracotta"
+    },
+    "chiselsandbits:blackstone": {
+      "textures": "blackstone"
+    },
+    "chiselsandbits:blackstone_top": {
+      "textures": "blackstone_top"
+    },
+    "chiselsandbits:blue_concrete": {
+      "textures": "blue_concrete"
+    },
+    "chiselsandbits:blue_glazed_terracotta": {
+      "textures": "blue_glazed_terracotta"
+    },
+    "chiselsandbits:blue_ice": {
+      "textures": "blue_ice"
+    },
+    "chiselsandbits:blue_stained_glass": {
+      "textures": "blue_stained_glass"
+    },
+    "chiselsandbits:blue_terracotta": {
+      "textures": "blue_terracotta"
+    },
+    "chiselsandbits:brown_stained_glass": {
+      "textures": "brown_stained_glass"
+    },
+    "chiselsandbits:brown_terracotta": {
+      "textures": "brown_terracotta"
+    },
+    "chiselsandbits:cherry_leaves": {
+      "textures": "cherry_leaves"
+    },
+    "chiselsandbits:cherry_planks": {
+      "textures": "cherry_planks"
+    },
+    "chiselsandbits:chiseled_copper": {
+      "textures": "chiseled_copper"
+    },
+    "chiselsandbits:chiseled_quartz_block_side": {
+      "textures": "chiseled_quartz_block_side"
+    },
+    "chiselsandbits:chiseled_quartz_block_top": {
+      "textures": "chiseled_quartz_block_top"
+    },
+    "chiselsandbits:chiseled_red_sandstone": {
+      "textures": "chiseled_red_sandstone"
+    },
+    "chiselsandbits:chiseled_resin_bricks": {
+      "textures": "chiseled_resin_bricks"
+    },
+    "chiselsandbits:chiseled_sandstone": {
+      "textures": "chiseled_sandstone"
+    },
+    "chiselsandbits:clay": {
+      "textures": "clay"
+    },
+    "chiselsandbits:coal_block": {
+      "textures": "coal_block"
+    },
+    "chiselsandbits:coarse_dirt": {
+      "textures": "coarse_dirt"
+    },
+    "chiselsandbits:cobbled_deepslate": {
+      "textures": "cobbled_deepslate"
+    },
+    "chiselsandbits:cobblestone": {
+      "textures": "cobblestone"
+    },
+    "chiselsandbits:copper_block": {
+      "textures": "copper_block"
+    },
+    "chiselsandbits:cracked_stone_bricks": {
+      "textures": "cracked_stone_bricks"
+    },
+    "chiselsandbits:crimson_log_side": {
+      "textures": "crimson_log_side"
+    },
+    "chiselsandbits:crimson_log_top": {
+      "textures": "crimson_log_top"
+    },
+    "chiselsandbits:crimson_nylium_side": {
+      "textures": "crimson_nylium_side"
+    },
+    "chiselsandbits:crimson_nylium_top": {
+      "textures": "crimson_nylium_top"
+    },
+    "chiselsandbits:crimson_planks": {
+      "textures": "crimson_planks"
+    },
+    "chiselsandbits:cut_red_sandstone": {
+      "textures": "cut_red_sandstone"
+    },
+    "chiselsandbits:cut_sandstone": {
+      "textures": "cut_sandstone"
+    },
+    "chiselsandbits:cyan_stained_glass": {
+      "textures": "cyan_stained_glass"
+    },
+    "chiselsandbits:dark_oak_log_side": {
+      "textures": "dark_oak_log_side"
+    },
+    "chiselsandbits:dark_oak_log_top": {
+      "textures": "dark_oak_log_top"
+    },
+    "chiselsandbits:dark_oak_planks": {
+      "textures": "dark_oak_planks"
+    },
+    "chiselsandbits:deepslate": {
+      "textures": "deepslate"
+    },
+    "chiselsandbits:deepslate_bricks": {
+      "textures": "deepslate_bricks"
+    },
+    "chiselsandbits:deepslate_top": {
+      "textures": "deepslate_top"
+    },
+    "chiselsandbits:diamond_block": {
+      "textures": "diamond_block"
+    },
+    "chiselsandbits:diorite": {
+      "textures": "diorite"
+    },
+    "chiselsandbits:dirt": {
+      "textures": "dirt"
+    },
+    "chiselsandbits:dirt_podzol_bottom": {
+      "textures": "dirt_podzol_bottom"
+    },
+    "chiselsandbits:dirt_podzol_side": {
+      "textures": "dirt_podzol_side"
+    },
+    "chiselsandbits:dirt_podzol_top": {
+      "textures": "dirt_podzol_top"
+    },
+    "chiselsandbits:dirt_with_roots": {
+      "textures": "dirt_with_roots"
+    },
+    "chiselsandbits:dripstone_block": {
+      "textures": "dripstone_block"
+    },
+    "chiselsandbits:emerald_block": {
+      "textures": "emerald_block"
+    },
+    "chiselsandbits:end_bricks": {
+      "textures": "end_bricks"
+    },
+    "chiselsandbits:end_stone": {
+      "textures": "end_stone"
+    },
+    "chiselsandbits:exposed_copper": {
+      "textures": "exposed_copper"
+    },
+    "chiselsandbits:farmland": {
+      "textures": "farmland"
+    },
+    "chiselsandbits:farmland_side": {
+      "textures": "farmland_side"
+    },
+    "chiselsandbits:flattened_dirt": {
+      "textures": "flattened_dirt"
+    },
+    "chiselsandbits:flattened_quartz_block_side": {
+      "textures": "flattened_quartz_block_side"
+    },
+    "chiselsandbits:flattened_quartz_block_top": {
+      "textures": "flattened_quartz_block_top"
+    },
+    "chiselsandbits:flattened_redsandstone": {
+      "textures": "flattened_redsandstone"
+    },
+    "chiselsandbits:flattened_redsandstone_bottom": {
+      "textures": "flattened_redsandstone_bottom"
+    },
+    "chiselsandbits:flattened_redsandstone_top": {
+      "textures": "flattened_redsandstone_top"
+    },
+    "chiselsandbits:flattened_sand": {
+      "textures": "flattened_sand"
+    },
+    "chiselsandbits:flattened_sandstone": {
+      "textures": "flattened_sandstone"
+    },
+    "chiselsandbits:flattened_sandstone_bottom": {
+      "textures": "flattened_sandstone_bottom"
+    },
+    "chiselsandbits:flattened_sandstone_top": {
+      "textures": "flattened_sandstone_top"
+    },
+    "chiselsandbits:flattened_stone": {
+      "textures": "flattened_stone"
+    },
+    "chiselsandbits:flowing_lava": {
+      "textures": "flowing_lava"
+    },
+    "chiselsandbits:flowing_water_grey": {
+      "textures": "flowing_water_grey"
+    },
+    "chiselsandbits:frosted_ice": {
+      "textures": "frosted_ice"
+    },
+    "chiselsandbits:glass": {
+      "textures": "glass"
+    },
+    "chiselsandbits:gold_block": {
+      "textures": "gold_block"
+    },
+    "chiselsandbits:granite": {
+      "textures": "granite"
+    },
+    "chiselsandbits:grass_bottom": {
+      "textures": "grass_bottom"
+    },
+    "chiselsandbits:grass_path_side": {
+      "textures": "grass_path_side"
+    },
+    "chiselsandbits:grass_path_top": {
+      "textures": "grass_path_top"
+    },
+    "chiselsandbits:grass_side": {
+      "textures": "grass_side"
+    },
+    "chiselsandbits:grass_top": {
+      "textures": "grass_top"
+    },
+    "chiselsandbits:gravel": {
+      "textures": "gravel"
+    },
+    "chiselsandbits:gray_stained_glass": {
+      "textures": "gray_stained_glass"
+    },
+    "chiselsandbits:green_concrete": {
+      "textures": "green_concrete"
+    },
+    "chiselsandbits:green_glazed_terracotta": {
+      "textures": "green_glazed_terracotta"
+    },
+    "chiselsandbits:green_stained_glass": {
+      "textures": "green_stained_glass"
+    },
+    "chiselsandbits:green_terracotta": {
+      "textures": "green_terracotta"
+    },
+    "chiselsandbits:hardened_clay": {
+      "textures": "hardened_clay"
+    },
+    "chiselsandbits:ice": {
+      "textures": "ice"
+    },
+    "chiselsandbits:ice_packed": {
+      "textures": "ice_packed"
+    },
+    "chiselsandbits:iron_block": {
+      "textures": "iron_block"
+    },
+    "chiselsandbits:jungle_leaves": {
+      "textures": "jungle_leaves"
+    },
+    "chiselsandbits:jungle_log_side": {
+      "textures": "jungle_log_side"
+    },
+    "chiselsandbits:jungle_log_top": {
+      "textures": "jungle_log_top"
+    },
+    "chiselsandbits:jungle_planks": {
+      "textures": "jungle_planks"
+    },
+    "chiselsandbits:lapis_block": {
+      "textures": "lapis_block"
+    },
+    "chiselsandbits:light_blue_stained_glass": {
+      "textures": "light_blue_stained_glass"
+    },
+    "chiselsandbits:light_gray_stained_glass": {
+      "textures": "light_gray_stained_glass"
+    },
+    "chiselsandbits:lime_stained_glass": {
+      "textures": "lime_stained_glass"
+    },
+    "chiselsandbits:magenta_stained_glass": {
+      "textures": "magenta_stained_glass"
+    },
+    "chiselsandbits:magma": {
+      "textures": "magma"
+    },
+    "chiselsandbits:mangrove_leaves": {
+      "textures": "mangrove_leaves"
+    },
+    "chiselsandbits:mangrove_planks": {
+      "textures": "mangrove_planks"
+    },
+    "chiselsandbits:moss_block": {
+      "textures": "moss_block"
+    },
+    "chiselsandbits:mossy_stone_bricks": {
+      "textures": "mossy_stone_bricks"
+    },
+    "chiselsandbits:mud": {
+      "textures": "mud"
+    },
+    "chiselsandbits:mud_bricks": {
+      "textures": "mud_bricks"
+    },
+    "chiselsandbits:mycelium_bottom": {
+      "textures": "mycelium_bottom"
+    },
+    "chiselsandbits:mycelium_side": {
+      "textures": "mycelium_side"
+    },
+    "chiselsandbits:mycelium_top": {
+      "textures": "mycelium_top"
+    },
+    "chiselsandbits:nether_wart_block": {
+      "textures": "nether_wart_block"
+    },
+    "chiselsandbits:netherite_block": {
+      "textures": "netherite_block"
+    },
+    "chiselsandbits:netherrack": {
+      "textures": "netherrack"
+    },
+    "chiselsandbits:oak_leaves": {
+      "textures": "oak_leaves"
+    },
+    "chiselsandbits:oak_log_side": {
+      "textures": "oak_log_side"
+    },
+    "chiselsandbits:oak_log_top": {
+      "textures": "oak_log_top"
+    },
+    "chiselsandbits:oak_planks": {
+      "textures": "oak_planks"
+    },
+    "chiselsandbits:orange_concrete": {
+      "textures": "orange_concrete"
+    },
+    "chiselsandbits:orange_stained_glass": {
+      "textures": "orange_stained_glass"
+    },
+    "chiselsandbits:orange_terracotta": {
+      "textures": "orange_terracotta"
+    },
+    "chiselsandbits:oxidized_copper": {
+      "textures": "oxidized_copper"
+    },
+    "chiselsandbits:packed_mud": {
+      "textures": "packed_mud"
+    },
+    "chiselsandbits:pale_oak_leaves": {
+      "textures": "pale_oak_leaves"
+    },
+    "chiselsandbits:pale_oak_planks": {
+      "textures": "pale_oak_planks"
+    },
+    "chiselsandbits:pink_stained_glass": {
+      "textures": "pink_stained_glass"
+    },
+    "chiselsandbits:polished_deepslate": {
+      "textures": "polished_deepslate"
+    },
+    "chiselsandbits:powder_snow": {
+      "textures": "powder_snow"
+    },
+    "chiselsandbits:purple_concrete": {
+      "textures": "purple_concrete"
+    },
+    "chiselsandbits:purple_stained_glass": {
+      "textures": "purple_stained_glass"
+    },
+    "chiselsandbits:quartz_bricks": {
+      "textures": "quartz_bricks"
+    },
+    "chiselsandbits:raw_gold_block": {
+      "textures": "raw_gold_block"
+    },
+    "chiselsandbits:raw_iron_block": {
+      "textures": "raw_iron_block"
+    },
+    "chiselsandbits:red_concrete": {
+      "textures": "red_concrete"
+    },
+    "chiselsandbits:red_glazed_terracotta": {
+      "textures": "red_glazed_terracotta"
+    },
+    "chiselsandbits:red_sand": {
+      "textures": "red_sand"
+    },
+    "chiselsandbits:red_terracotta": {
+      "textures": "red_terracotta"
+    },
+    "chiselsandbits:redstone_block": {
+      "textures": "redstone_block"
+    },
+    "chiselsandbits:resin_block": {
+      "textures": "resin_block"
+    },
+    "chiselsandbits:resin_bricks": {
+      "textures": "resin_bricks"
+    },
+    "chiselsandbits:resin_clump": {
+      "textures": "resin_clump"
+    },
+    "chiselsandbits:smooth_quartz": {
+      "textures": "smooth_quartz"
+    },
+    "chiselsandbits:smooth_red_sandstone": {
+      "textures": "smooth_red_sandstone"
+    },
+    "chiselsandbits:smooth_sandstone": {
+      "textures": "smooth_sandstone"
+    },
+    "chiselsandbits:smooth_stone": {
+      "textures": "smooth_stone"
+    },
+    "chiselsandbits:snow": {
+      "textures": "snow"
+    },
+    "chiselsandbits:soul_sand": {
+      "textures": "soul_sand"
+    },
+    "chiselsandbits:soul_soil": {
+      "textures": "soul_soil"
+    },
+    "chiselsandbits:spruce_leaves": {
+      "textures": "spruce_leaves"
+    },
+    "chiselsandbits:spruce_log_side": {
+      "textures": "spruce_log_side"
+    },
+    "chiselsandbits:spruce_log_top": {
+      "textures": "spruce_log_top"
+    },
+    "chiselsandbits:spruce_planks": {
+      "textures": "spruce_planks"
+    },
+    "chiselsandbits:still_lava": {
+      "textures": "still_lava"
+    },
+    "chiselsandbits:still_water_grey": {
+      "textures": "still_water_grey"
+    },
+    "chiselsandbits:stone_bricks": {
+      "textures": "stone_bricks"
+    },
+    "chiselsandbits:stripped_crimson_stem_side": {
+      "textures": "stripped_crimson_stem_side"
+    },
+    "chiselsandbits:stripped_crimson_stem_top": {
+      "textures": "stripped_crimson_stem_top"
+    },
+    "chiselsandbits:stripped_warped_stem_side": {
+      "textures": "stripped_warped_stem_side"
+    },
+    "chiselsandbits:stripped_warped_stem_top": {
+      "textures": "stripped_warped_stem_top"
+    },
+    "chiselsandbits:tinted_glass": {
+      "textures": "tinted_glass"
+    },
+    "chiselsandbits:tuff": {
+      "textures": "tuff"
+    },
+    "chiselsandbits:warped_nylium_side": {
+      "textures": "warped_nylium_side"
+    },
+    "chiselsandbits:warped_nylium_top": {
+      "textures": "warped_nylium_top"
+    },
+    "chiselsandbits:warped_planks": {
+      "textures": "warped_planks"
+    },
+    "chiselsandbits:warped_stem_side": {
+      "textures": "warped_stem_side"
+    },
+    "chiselsandbits:warped_stem_top": {
+      "textures": "warped_stem_top"
+    },
+    "chiselsandbits:warped_wart_block": {
+      "textures": "warped_wart_block"
+    },
+    "chiselsandbits:weathered_copper": {
+      "textures": "weathered_copper"
+    },
+    "chiselsandbits:white_concrete": {
+      "textures": "white_concrete"
+    },
+    "chiselsandbits:white_glazed_terracotta": {
+      "textures": "white_glazed_terracotta"
+    },
+    "chiselsandbits:white_stained_glass": {
+      "textures": "white_stained_glass"
+    },
+    "chiselsandbits:white_terracotta": {
+      "textures": "white_terracotta"
+    },
+    "chiselsandbits:wool_colored_black": {
+      "textures": "wool_colored_black"
+    },
+    "chiselsandbits:wool_colored_blue": {
+      "textures": "wool_colored_blue"
+    },
+    "chiselsandbits:wool_colored_green": {
+      "textures": "wool_colored_green"
+    },
+    "chiselsandbits:wool_colored_orange": {
+      "textures": "wool_colored_orange"
+    },
+    "chiselsandbits:wool_colored_purple": {
+      "textures": "wool_colored_purple"
+    },
+    "chiselsandbits:wool_colored_red": {
+      "textures": "wool_colored_red"
+    },
+    "chiselsandbits:wool_colored_white": {
+      "textures": "wool_colored_white"
+    },
+    "chiselsandbits:wool_colored_yellow": {
+      "textures": "wool_colored_yellow"
+    },
+    "chiselsandbits:yellow_concrete": {
+      "textures": "yellow_concrete"
+    },
+    "chiselsandbits:yellow_glazed_terracotta": {
+      "textures": "yellow_glazed_terracotta"
+    },
+    "chiselsandbits:yellow_stained_glass": {
+      "textures": "yellow_stained_glass"
+    },
+    "chiselsandbits:yellow_terracotta": {
+      "textures": "yellow_terracotta"
+    },
+    "chiselsandbits:bit_storage": {
+      "textures": "textures/blocks/bit_tank"
+    },
+    "chiselsandbits:chiseled_printer": {
+      "textures": "textures/blocks/bit_printer"
+    },
+    "chiselsandbits:pattern_scanner": {
+      "textures": "textures/blocks/pattern_scanner"
+    },
+    "chiselsandbits:modification_table": {
+      "textures": "textures/blocks/modification_table"
+    }
+  }
+}

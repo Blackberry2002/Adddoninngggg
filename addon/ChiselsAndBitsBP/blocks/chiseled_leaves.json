@@ -1,0 +1,3659 @@
+{
+  "format_version": "1.21.0",
+  "minecraft:block": {
+    "description": {
+      "identifier": "chiselsandbits:chiseled_leaves",
+      "states": {
+        "chiselsandbits:material": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "chiselsandbits:shape": [
+          "full",
+          "slab_bottom",
+          "slab_top",
+          "slab_north",
+          "slab_south",
+          "slab_east",
+          "slab_west"
+        ]
+      },
+      "menu_category": {
+        "category": "construction",
+        "group": "chiselsandbits:itemGroup.name.chiselsandbits_blocks"
+      }
+    },
+    "components": {
+      "minecraft:geometry": "geometry.chiseled_leaves_full",
+      "minecraft:material_instances": {
+        "side": {
+          "texture": "chiselsandbits:oak_leaves",
+          "render_method": "alpha_test",
+          "face_dimming": true,
+          "ambient_occlusion": true
+        },
+        "top": {
+          "texture": "chiselsandbits:oak_leaves",
+          "render_method": "alpha_test",
+          "face_dimming": true,
+          "ambient_occlusion": true
+        },
+        "bottom": {
+          "texture": "chiselsandbits:oak_leaves",
+          "render_method": "alpha_test",
+          "face_dimming": true,
+          "ambient_occlusion": true
+        }
+      },
+      "minecraft:destructible_by_mining": {
+        "base_time_to_destroy": 1.5
+      },
+      "minecraft:destructible_by_explosion": {
+        "explosion_resistance": 3
+      },
+      "minecraft:map_color": "#3e8f2f",
+      "minecraft:light_dampening": 15,
+      "minecraft:sound": {
+        "sound": "grass"
+      },
+      "minecraft:loot": "loot_tables/blocks/chiseled_leaves.json"
+    },
+    "permutations": [
+      {
+        "condition": "q.block_state('chiselsandbits:material') == 0",
+        "components": {
+          "minecraft:geometry": "geometry.chiseled_leaves_full",
+          "minecraft:material_instances": {
+            "side": {
+              "texture": "chiselsandbits:oak_leaves",
+              "render_method": "alpha_test",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "top": {
+              "texture": "chiselsandbits:oak_leaves",
+              "render_method": "alpha_test",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "bottom": {
+              "texture": "chiselsandbits:oak_leaves",
+              "render_method": "alpha_test",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            }
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('chiselsandbits:material') == 0 && q.block_state('chiselsandbits:shape') == 'slab_bottom'",
+        "components": {
+          "minecraft:geometry": "geometry.chiseled_leaves_slab_bottom",
+          "minecraft:material_instances": {
+            "side": {
+              "texture": "chiselsandbits:oak_leaves",
+              "render_method": "alpha_test",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "top": {
+              "texture": "chiselsandbits:oak_leaves",
+              "render_method": "alpha_test",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "bottom": {
+              "texture": "chiselsandbits:oak_leaves",
+              "render_method": "alpha_test",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            }
+          },
+          "minecraft:collision_box": {
+            "origin": [
+              -8,
+              -8,
+              -8
+            ],
+            "size": [
+              16,
+              8,
+              16
+            ]
+          },
+          "minecraft:selection_box": {
+            "origin": [
+              -8,
+              -8,
+              -8
+            ],
+            "size": [
+              16,
+              8,
+              16
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('chiselsandbits:material') == 0 && q.block_state('chiselsandbits:shape') == 'slab_top'",
+        "components": {
+          "minecraft:geometry": "geometry.chiseled_leaves_slab_top",
+          "minecraft:material_instances": {
+            "side": {
+              "texture": "chiselsandbits:oak_leaves",
+              "render_method": "alpha_test",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "top": {
+              "texture": "chiselsandbits:oak_leaves",
+              "render_method": "alpha_test",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "bottom": {
+              "texture": "chiselsandbits:oak_leaves",
+              "render_method": "alpha_test",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            }
+          },
+          "minecraft:collision_box": {
+            "origin": [
+              -8,
+              0,
+              -8
+            ],
+            "size": [
+              16,
+              8,
+              16
+            ]
+          },
+          "minecraft:selection_box": {
+            "origin": [
+              -8,
+              0,
+              -8
+            ],
+            "size": [
+              16,
+              8,
+              16
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('chiselsandbits:material') == 0 && q.block_state('chiselsandbits:shape') == 'slab_north'",
+        "components": {
+          "minecraft:geometry": "geometry.chiseled_leaves_slab_north",
+          "minecraft:material_instances": {
+            "side": {
+              "texture": "chiselsandbits:oak_leaves",
+              "render_method": "alpha_test",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "top": {
+              "texture": "chiselsandbits:oak_leaves",
+              "render_method": "alpha_test",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "bottom": {
+              "texture": "chiselsandbits:oak_leaves",
+              "render_method": "alpha_test",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            }
+          },
+          "minecraft:collision_box": {
+            "origin": [
+              -8,
+              -8,
+              -8
+            ],
+            "size": [
+              16,
+              16,
+              8
+            ]
+          },
+          "minecraft:selection_box": {
+            "origin": [
+              -8,
+              -8,
+              -8
+            ],
+            "size": [
+              16,
+              16,
+              8
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('chiselsandbits:material') == 0 && q.block_state('chiselsandbits:shape') == 'slab_south'",
+        "components": {
+          "minecraft:geometry": "geometry.chiseled_leaves_slab_south",
+          "minecraft:material_instances": {
+            "side": {
+              "texture": "chiselsandbits:oak_leaves",
+              "render_method": "alpha_test",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "top": {
+              "texture": "chiselsandbits:oak_leaves",
+              "render_method": "alpha_test",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "bottom": {
+              "texture": "chiselsandbits:oak_leaves",
+              "render_method": "alpha_test",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            }
+          },
+          "minecraft:collision_box": {
+            "origin": [
+              -8,
+              -8,
+              0
+            ],
+            "size": [
+              16,
+              16,
+              8
+            ]
+          },
+          "minecraft:selection_box": {
+            "origin": [
+              -8,
+              -8,
+              0
+            ],
+            "size": [
+              16,
+              16,
+              8
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('chiselsandbits:material') == 0 && q.block_state('chiselsandbits:shape') == 'slab_east'",
+        "components": {
+          "minecraft:geometry": "geometry.chiseled_leaves_slab_east",
+          "minecraft:material_instances": {
+            "side": {
+              "texture": "chiselsandbits:oak_leaves",
+              "render_method": "alpha_test",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "top": {
+              "texture": "chiselsandbits:oak_leaves",
+              "render_method": "alpha_test",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "bottom": {
+              "texture": "chiselsandbits:oak_leaves",
+              "render_method": "alpha_test",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            }
+          },
+          "minecraft:collision_box": {
+            "origin": [
+              0,
+              -8,
+              -8
+            ],
+            "size": [
+              8,
+              16,
+              16
+            ]
+          },
+          "minecraft:selection_box": {
+            "origin": [
+              0,
+              -8,
+              -8
+            ],
+            "size": [
+              8,
+              16,
+              16
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('chiselsandbits:material') == 0 && q.block_state('chiselsandbits:shape') == 'slab_west'",
+        "components": {
+          "minecraft:geometry": "geometry.chiseled_leaves_slab_west",
+          "minecraft:material_instances": {
+            "side": {
+              "texture": "chiselsandbits:oak_leaves",
+              "render_method": "alpha_test",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "top": {
+              "texture": "chiselsandbits:oak_leaves",
+              "render_method": "alpha_test",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "bottom": {
+              "texture": "chiselsandbits:oak_leaves",
+              "render_method": "alpha_test",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            }
+          },
+          "minecraft:collision_box": {
+            "origin": [
+              -8,
+              -8,
+              -8
+            ],
+            "size": [
+              8,
+              16,
+              16
+            ]
+          },
+          "minecraft:selection_box": {
+            "origin": [
+              -8,
+              -8,
+              -8
+            ],
+            "size": [
+              8,
+              16,
+              16
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('chiselsandbits:material') == 1",
+        "components": {
+          "minecraft:geometry": "geometry.chiseled_leaves_full",
+          "minecraft:material_instances": {
+            "side": {
+              "texture": "chiselsandbits:spruce_leaves",
+              "render_method": "alpha_test",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "top": {
+              "texture": "chiselsandbits:spruce_leaves",
+              "render_method": "alpha_test",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "bottom": {
+              "texture": "chiselsandbits:spruce_leaves",
+              "render_method": "alpha_test",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            }
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('chiselsandbits:material') == 1 && q.block_state('chiselsandbits:shape') == 'slab_bottom'",
+        "components": {
+          "minecraft:geometry": "geometry.chiseled_leaves_slab_bottom",
+          "minecraft:material_instances": {
+            "side": {
+              "texture": "chiselsandbits:spruce_leaves",
+              "render_method": "alpha_test",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "top": {
+              "texture": "chiselsandbits:spruce_leaves",
+              "render_method": "alpha_test",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "bottom": {
+              "texture": "chiselsandbits:spruce_leaves",
+              "render_method": "alpha_test",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            }
+          },
+          "minecraft:collision_box": {
+            "origin": [
+              -8,
+              -8,
+              -8
+            ],
+            "size": [
+              16,
+              8,
+              16
+            ]
+          },
+          "minecraft:selection_box": {
+            "origin": [
+              -8,
+              -8,
+              -8
+            ],
+            "size": [
+              16,
+              8,
+              16
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('chiselsandbits:material') == 1 && q.block_state('chiselsandbits:shape') == 'slab_top'",
+        "components": {
+          "minecraft:geometry": "geometry.chiseled_leaves_slab_top",
+          "minecraft:material_instances": {
+            "side": {
+              "texture": "chiselsandbits:spruce_leaves",
+              "render_method": "alpha_test",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "top": {
+              "texture": "chiselsandbits:spruce_leaves",
+              "render_method": "alpha_test",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "bottom": {
+              "texture": "chiselsandbits:spruce_leaves",
+              "render_method": "alpha_test",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            }
+          },
+          "minecraft:collision_box": {
+            "origin": [
+              -8,
+              0,
+              -8
+            ],
+            "size": [
+              16,
+              8,
+              16
+            ]
+          },
+          "minecraft:selection_box": {
+            "origin": [
+              -8,
+              0,
+              -8
+            ],
+            "size": [
+              16,
+              8,
+              16
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('chiselsandbits:material') == 1 && q.block_state('chiselsandbits:shape') == 'slab_north'",
+        "components": {
+          "minecraft:geometry": "geometry.chiseled_leaves_slab_north",
+          "minecraft:material_instances": {
+            "side": {
+              "texture": "chiselsandbits:spruce_leaves",
+              "render_method": "alpha_test",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "top": {
+              "texture": "chiselsandbits:spruce_leaves",
+              "render_method": "alpha_test",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "bottom": {
+              "texture": "chiselsandbits:spruce_leaves",
+              "render_method": "alpha_test",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            }
+          },
+          "minecraft:collision_box": {
+            "origin": [
+              -8,
+              -8,
+              -8
+            ],
+            "size": [
+              16,
+              16,
+              8
+            ]
+          },
+          "minecraft:selection_box": {
+            "origin": [
+              -8,
+              -8,
+              -8
+            ],
+            "size": [
+              16,
+              16,
+              8
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('chiselsandbits:material') == 1 && q.block_state('chiselsandbits:shape') == 'slab_south'",
+        "components": {
+          "minecraft:geometry": "geometry.chiseled_leaves_slab_south",
+          "minecraft:material_instances": {
+            "side": {
+              "texture": "chiselsandbits:spruce_leaves",
+              "render_method": "alpha_test",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "top": {
+              "texture": "chiselsandbits:spruce_leaves",
+              "render_method": "alpha_test",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "bottom": {
+              "texture": "chiselsandbits:spruce_leaves",
+              "render_method": "alpha_test",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            }
+          },
+          "minecraft:collision_box": {
+            "origin": [
+              -8,
+              -8,
+              0
+            ],
+            "size": [
+              16,
+              16,
+              8
+            ]
+          },
+          "minecraft:selection_box": {
+            "origin": [
+              -8,
+              -8,
+              0
+            ],
+            "size": [
+              16,
+              16,
+              8
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('chiselsandbits:material') == 1 && q.block_state('chiselsandbits:shape') == 'slab_east'",
+        "components": {
+          "minecraft:geometry": "geometry.chiseled_leaves_slab_east",
+          "minecraft:material_instances": {
+            "side": {
+              "texture": "chiselsandbits:spruce_leaves",
+              "render_method": "alpha_test",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "top": {
+              "texture": "chiselsandbits:spruce_leaves",
+              "render_method": "alpha_test",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "bottom": {
+              "texture": "chiselsandbits:spruce_leaves",
+              "render_method": "alpha_test",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            }
+          },
+          "minecraft:collision_box": {
+            "origin": [
+              0,
+              -8,
+              -8
+            ],
+            "size": [
+              8,
+              16,
+              16
+            ]
+          },
+          "minecraft:selection_box": {
+            "origin": [
+              0,
+              -8,
+              -8
+            ],
+            "size": [
+              8,
+              16,
+              16
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('chiselsandbits:material') == 1 && q.block_state('chiselsandbits:shape') == 'slab_west'",
+        "components": {
+          "minecraft:geometry": "geometry.chiseled_leaves_slab_west",
+          "minecraft:material_instances": {
+            "side": {
+              "texture": "chiselsandbits:spruce_leaves",
+              "render_method": "alpha_test",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "top": {
+              "texture": "chiselsandbits:spruce_leaves",
+              "render_method": "alpha_test",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "bottom": {
+              "texture": "chiselsandbits:spruce_leaves",
+              "render_method": "alpha_test",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            }
+          },
+          "minecraft:collision_box": {
+            "origin": [
+              -8,
+              -8,
+              -8
+            ],
+            "size": [
+              8,
+              16,
+              16
+            ]
+          },
+          "minecraft:selection_box": {
+            "origin": [
+              -8,
+              -8,
+              -8
+            ],
+            "size": [
+              8,
+              16,
+              16
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('chiselsandbits:material') == 2",
+        "components": {
+          "minecraft:geometry": "geometry.chiseled_leaves_full",
+          "minecraft:material_instances": {
+            "side": {
+              "texture": "chiselsandbits:birch_leaves",
+              "render_method": "alpha_test",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "top": {
+              "texture": "chiselsandbits:birch_leaves",
+              "render_method": "alpha_test",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "bottom": {
+              "texture": "chiselsandbits:birch_leaves",
+              "render_method": "alpha_test",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            }
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('chiselsandbits:material') == 2 && q.block_state('chiselsandbits:shape') == 'slab_bottom'",
+        "components": {
+          "minecraft:geometry": "geometry.chiseled_leaves_slab_bottom",
+          "minecraft:material_instances": {
+            "side": {
+              "texture": "chiselsandbits:birch_leaves",
+              "render_method": "alpha_test",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "top": {
+              "texture": "chiselsandbits:birch_leaves",
+              "render_method": "alpha_test",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "bottom": {
+              "texture": "chiselsandbits:birch_leaves",
+              "render_method": "alpha_test",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            }
+          },
+          "minecraft:collision_box": {
+            "origin": [
+              -8,
+              -8,
+              -8
+            ],
+            "size": [
+              16,
+              8,
+              16
+            ]
+          },
+          "minecraft:selection_box": {
+            "origin": [
+              -8,
+              -8,
+              -8
+            ],
+            "size": [
+              16,
+              8,
+              16
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('chiselsandbits:material') == 2 && q.block_state('chiselsandbits:shape') == 'slab_top'",
+        "components": {
+          "minecraft:geometry": "geometry.chiseled_leaves_slab_top",
+          "minecraft:material_instances": {
+            "side": {
+              "texture": "chiselsandbits:birch_leaves",
+              "render_method": "alpha_test",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "top": {
+              "texture": "chiselsandbits:birch_leaves",
+              "render_method": "alpha_test",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "bottom": {
+              "texture": "chiselsandbits:birch_leaves",
+              "render_method": "alpha_test",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            }
+          },
+          "minecraft:collision_box": {
+            "origin": [
+              -8,
+              0,
+              -8
+            ],
+            "size": [
+              16,
+              8,
+              16
+            ]
+          },
+          "minecraft:selection_box": {
+            "origin": [
+              -8,
+              0,
+              -8
+            ],
+            "size": [
+              16,
+              8,
+              16
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('chiselsandbits:material') == 2 && q.block_state('chiselsandbits:shape') == 'slab_north'",
+        "components": {
+          "minecraft:geometry": "geometry.chiseled_leaves_slab_north",
+          "minecraft:material_instances": {
+            "side": {
+              "texture": "chiselsandbits:birch_leaves",
+              "render_method": "alpha_test",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "top": {
+              "texture": "chiselsandbits:birch_leaves",
+              "render_method": "alpha_test",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "bottom": {
+              "texture": "chiselsandbits:birch_leaves",
+              "render_method": "alpha_test",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            }
+          },
+          "minecraft:collision_box": {
+            "origin": [
+              -8,
+              -8,
+              -8
+            ],
+            "size": [
+              16,
+              16,
+              8
+            ]
+          },
+          "minecraft:selection_box": {
+            "origin": [
+              -8,
+              -8,
+              -8
+            ],
+            "size": [
+              16,
+              16,
+              8
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('chiselsandbits:material') == 2 && q.block_state('chiselsandbits:shape') == 'slab_south'",
+        "components": {
+          "minecraft:geometry": "geometry.chiseled_leaves_slab_south",
+          "minecraft:material_instances": {
+            "side": {
+              "texture": "chiselsandbits:birch_leaves",
+              "render_method": "alpha_test",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "top": {
+              "texture": "chiselsandbits:birch_leaves",
+              "render_method": "alpha_test",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "bottom": {
+              "texture": "chiselsandbits:birch_leaves",
+              "render_method": "alpha_test",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            }
+          },
+          "minecraft:collision_box": {
+            "origin": [
+              -8,
+              -8,
+              0
+            ],
+            "size": [
+              16,
+              16,
+              8
+            ]
+          },
+          "minecraft:selection_box": {
+            "origin": [
+              -8,
+              -8,
+              0
+            ],
+            "size": [
+              16,
+              16,
+              8
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('chiselsandbits:material') == 2 && q.block_state('chiselsandbits:shape') == 'slab_east'",
+        "components": {
+          "minecraft:geometry": "geometry.chiseled_leaves_slab_east",
+          "minecraft:material_instances": {
+            "side": {
+              "texture": "chiselsandbits:birch_leaves",
+              "render_method": "alpha_test",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "top": {
+              "texture": "chiselsandbits:birch_leaves",
+              "render_method": "alpha_test",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "bottom": {
+              "texture": "chiselsandbits:birch_leaves",
+              "render_method": "alpha_test",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            }
+          },
+          "minecraft:collision_box": {
+            "origin": [
+              0,
+              -8,
+              -8
+            ],
+            "size": [
+              8,
+              16,
+              16
+            ]
+          },
+          "minecraft:selection_box": {
+            "origin": [
+              0,
+              -8,
+              -8
+            ],
+            "size": [
+              8,
+              16,
+              16
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('chiselsandbits:material') == 2 && q.block_state('chiselsandbits:shape') == 'slab_west'",
+        "components": {
+          "minecraft:geometry": "geometry.chiseled_leaves_slab_west",
+          "minecraft:material_instances": {
+            "side": {
+              "texture": "chiselsandbits:birch_leaves",
+              "render_method": "alpha_test",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "top": {
+              "texture": "chiselsandbits:birch_leaves",
+              "render_method": "alpha_test",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "bottom": {
+              "texture": "chiselsandbits:birch_leaves",
+              "render_method": "alpha_test",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            }
+          },
+          "minecraft:collision_box": {
+            "origin": [
+              -8,
+              -8,
+              -8
+            ],
+            "size": [
+              8,
+              16,
+              16
+            ]
+          },
+          "minecraft:selection_box": {
+            "origin": [
+              -8,
+              -8,
+              -8
+            ],
+            "size": [
+              8,
+              16,
+              16
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('chiselsandbits:material') == 3",
+        "components": {
+          "minecraft:geometry": "geometry.chiseled_leaves_full",
+          "minecraft:material_instances": {
+            "side": {
+              "texture": "chiselsandbits:jungle_leaves",
+              "render_method": "alpha_test",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "top": {
+              "texture": "chiselsandbits:jungle_leaves",
+              "render_method": "alpha_test",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "bottom": {
+              "texture": "chiselsandbits:jungle_leaves",
+              "render_method": "alpha_test",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            }
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('chiselsandbits:material') == 3 && q.block_state('chiselsandbits:shape') == 'slab_bottom'",
+        "components": {
+          "minecraft:geometry": "geometry.chiseled_leaves_slab_bottom",
+          "minecraft:material_instances": {
+            "side": {
+              "texture": "chiselsandbits:jungle_leaves",
+              "render_method": "alpha_test",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "top": {
+              "texture": "chiselsandbits:jungle_leaves",
+              "render_method": "alpha_test",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "bottom": {
+              "texture": "chiselsandbits:jungle_leaves",
+              "render_method": "alpha_test",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            }
+          },
+          "minecraft:collision_box": {
+            "origin": [
+              -8,
+              -8,
+              -8
+            ],
+            "size": [
+              16,
+              8,
+              16
+            ]
+          },
+          "minecraft:selection_box": {
+            "origin": [
+              -8,
+              -8,
+              -8
+            ],
+            "size": [
+              16,
+              8,
+              16
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('chiselsandbits:material') == 3 && q.block_state('chiselsandbits:shape') == 'slab_top'",
+        "components": {
+          "minecraft:geometry": "geometry.chiseled_leaves_slab_top",
+          "minecraft:material_instances": {
+            "side": {
+              "texture": "chiselsandbits:jungle_leaves",
+              "render_method": "alpha_test",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "top": {
+              "texture": "chiselsandbits:jungle_leaves",
+              "render_method": "alpha_test",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "bottom": {
+              "texture": "chiselsandbits:jungle_leaves",
+              "render_method": "alpha_test",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            }
+          },
+          "minecraft:collision_box": {
+            "origin": [
+              -8,
+              0,
+              -8
+            ],
+            "size": [
+              16,
+              8,
+              16
+            ]
+          },
+          "minecraft:selection_box": {
+            "origin": [
+              -8,
+              0,
+              -8
+            ],
+            "size": [
+              16,
+              8,
+              16
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('chiselsandbits:material') == 3 && q.block_state('chiselsandbits:shape') == 'slab_north'",
+        "components": {
+          "minecraft:geometry": "geometry.chiseled_leaves_slab_north",
+          "minecraft:material_instances": {
+            "side": {
+              "texture": "chiselsandbits:jungle_leaves",
+              "render_method": "alpha_test",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "top": {
+              "texture": "chiselsandbits:jungle_leaves",
+              "render_method": "alpha_test",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "bottom": {
+              "texture": "chiselsandbits:jungle_leaves",
+              "render_method": "alpha_test",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            }
+          },
+          "minecraft:collision_box": {
+            "origin": [
+              -8,
+              -8,
+              -8
+            ],
+            "size": [
+              16,
+              16,
+              8
+            ]
+          },
+          "minecraft:selection_box": {
+            "origin": [
+              -8,
+              -8,
+              -8
+            ],
+            "size": [
+              16,
+              16,
+              8
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('chiselsandbits:material') == 3 && q.block_state('chiselsandbits:shape') == 'slab_south'",
+        "components": {
+          "minecraft:geometry": "geometry.chiseled_leaves_slab_south",
+          "minecraft:material_instances": {
+            "side": {
+              "texture": "chiselsandbits:jungle_leaves",
+              "render_method": "alpha_test",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "top": {
+              "texture": "chiselsandbits:jungle_leaves",
+              "render_method": "alpha_test",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "bottom": {
+              "texture": "chiselsandbits:jungle_leaves",
+              "render_method": "alpha_test",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            }
+          },
+          "minecraft:collision_box": {
+            "origin": [
+              -8,
+              -8,
+              0
+            ],
+            "size": [
+              16,
+              16,
+              8
+            ]
+          },
+          "minecraft:selection_box": {
+            "origin": [
+              -8,
+              -8,
+              0
+            ],
+            "size": [
+              16,
+              16,
+              8
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('chiselsandbits:material') == 3 && q.block_state('chiselsandbits:shape') == 'slab_east'",
+        "components": {
+          "minecraft:geometry": "geometry.chiseled_leaves_slab_east",
+          "minecraft:material_instances": {
+            "side": {
+              "texture": "chiselsandbits:jungle_leaves",
+              "render_method": "alpha_test",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "top": {
+              "texture": "chiselsandbits:jungle_leaves",
+              "render_method": "alpha_test",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "bottom": {
+              "texture": "chiselsandbits:jungle_leaves",
+              "render_method": "alpha_test",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            }
+          },
+          "minecraft:collision_box": {
+            "origin": [
+              0,
+              -8,
+              -8
+            ],
+            "size": [
+              8,
+              16,
+              16
+            ]
+          },
+          "minecraft:selection_box": {
+            "origin": [
+              0,
+              -8,
+              -8
+            ],
+            "size": [
+              8,
+              16,
+              16
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('chiselsandbits:material') == 3 && q.block_state('chiselsandbits:shape') == 'slab_west'",
+        "components": {
+          "minecraft:geometry": "geometry.chiseled_leaves_slab_west",
+          "minecraft:material_instances": {
+            "side": {
+              "texture": "chiselsandbits:jungle_leaves",
+              "render_method": "alpha_test",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "top": {
+              "texture": "chiselsandbits:jungle_leaves",
+              "render_method": "alpha_test",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "bottom": {
+              "texture": "chiselsandbits:jungle_leaves",
+              "render_method": "alpha_test",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            }
+          },
+          "minecraft:collision_box": {
+            "origin": [
+              -8,
+              -8,
+              -8
+            ],
+            "size": [
+              8,
+              16,
+              16
+            ]
+          },
+          "minecraft:selection_box": {
+            "origin": [
+              -8,
+              -8,
+              -8
+            ],
+            "size": [
+              8,
+              16,
+              16
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('chiselsandbits:material') == 4",
+        "components": {
+          "minecraft:geometry": "geometry.chiseled_leaves_full",
+          "minecraft:material_instances": {
+            "side": {
+              "texture": "chiselsandbits:acacia_leaves",
+              "render_method": "alpha_test",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "top": {
+              "texture": "chiselsandbits:acacia_leaves",
+              "render_method": "alpha_test",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "bottom": {
+              "texture": "chiselsandbits:acacia_leaves",
+              "render_method": "alpha_test",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            }
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('chiselsandbits:material') == 4 && q.block_state('chiselsandbits:shape') == 'slab_bottom'",
+        "components": {
+          "minecraft:geometry": "geometry.chiseled_leaves_slab_bottom",
+          "minecraft:material_instances": {
+            "side": {
+              "texture": "chiselsandbits:acacia_leaves",
+              "render_method": "alpha_test",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "top": {
+              "texture": "chiselsandbits:acacia_leaves",
+              "render_method": "alpha_test",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "bottom": {
+              "texture": "chiselsandbits:acacia_leaves",
+              "render_method": "alpha_test",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            }
+          },
+          "minecraft:collision_box": {
+            "origin": [
+              -8,
+              -8,
+              -8
+            ],
+            "size": [
+              16,
+              8,
+              16
+            ]
+          },
+          "minecraft:selection_box": {
+            "origin": [
+              -8,
+              -8,
+              -8
+            ],
+            "size": [
+              16,
+              8,
+              16
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('chiselsandbits:material') == 4 && q.block_state('chiselsandbits:shape') == 'slab_top'",
+        "components": {
+          "minecraft:geometry": "geometry.chiseled_leaves_slab_top",
+          "minecraft:material_instances": {
+            "side": {
+              "texture": "chiselsandbits:acacia_leaves",
+              "render_method": "alpha_test",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "top": {
+              "texture": "chiselsandbits:acacia_leaves",
+              "render_method": "alpha_test",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "bottom": {
+              "texture": "chiselsandbits:acacia_leaves",
+              "render_method": "alpha_test",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            }
+          },
+          "minecraft:collision_box": {
+            "origin": [
+              -8,
+              0,
+              -8
+            ],
+            "size": [
+              16,
+              8,
+              16
+            ]
+          },
+          "minecraft:selection_box": {
+            "origin": [
+              -8,
+              0,
+              -8
+            ],
+            "size": [
+              16,
+              8,
+              16
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('chiselsandbits:material') == 4 && q.block_state('chiselsandbits:shape') == 'slab_north'",
+        "components": {
+          "minecraft:geometry": "geometry.chiseled_leaves_slab_north",
+          "minecraft:material_instances": {
+            "side": {
+              "texture": "chiselsandbits:acacia_leaves",
+              "render_method": "alpha_test",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "top": {
+              "texture": "chiselsandbits:acacia_leaves",
+              "render_method": "alpha_test",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "bottom": {
+              "texture": "chiselsandbits:acacia_leaves",
+              "render_method": "alpha_test",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            }
+          },
+          "minecraft:collision_box": {
+            "origin": [
+              -8,
+              -8,
+              -8
+            ],
+            "size": [
+              16,
+              16,
+              8
+            ]
+          },
+          "minecraft:selection_box": {
+            "origin": [
+              -8,
+              -8,
+              -8
+            ],
+            "size": [
+              16,
+              16,
+              8
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('chiselsandbits:material') == 4 && q.block_state('chiselsandbits:shape') == 'slab_south'",
+        "components": {
+          "minecraft:geometry": "geometry.chiseled_leaves_slab_south",
+          "minecraft:material_instances": {
+            "side": {
+              "texture": "chiselsandbits:acacia_leaves",
+              "render_method": "alpha_test",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "top": {
+              "texture": "chiselsandbits:acacia_leaves",
+              "render_method": "alpha_test",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "bottom": {
+              "texture": "chiselsandbits:acacia_leaves",
+              "render_method": "alpha_test",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            }
+          },
+          "minecraft:collision_box": {
+            "origin": [
+              -8,
+              -8,
+              0
+            ],
+            "size": [
+              16,
+              16,
+              8
+            ]
+          },
+          "minecraft:selection_box": {
+            "origin": [
+              -8,
+              -8,
+              0
+            ],
+            "size": [
+              16,
+              16,
+              8
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('chiselsandbits:material') == 4 && q.block_state('chiselsandbits:shape') == 'slab_east'",
+        "components": {
+          "minecraft:geometry": "geometry.chiseled_leaves_slab_east",
+          "minecraft:material_instances": {
+            "side": {
+              "texture": "chiselsandbits:acacia_leaves",
+              "render_method": "alpha_test",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "top": {
+              "texture": "chiselsandbits:acacia_leaves",
+              "render_method": "alpha_test",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "bottom": {
+              "texture": "chiselsandbits:acacia_leaves",
+              "render_method": "alpha_test",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            }
+          },
+          "minecraft:collision_box": {
+            "origin": [
+              0,
+              -8,
+              -8
+            ],
+            "size": [
+              8,
+              16,
+              16
+            ]
+          },
+          "minecraft:selection_box": {
+            "origin": [
+              0,
+              -8,
+              -8
+            ],
+            "size": [
+              8,
+              16,
+              16
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('chiselsandbits:material') == 4 && q.block_state('chiselsandbits:shape') == 'slab_west'",
+        "components": {
+          "minecraft:geometry": "geometry.chiseled_leaves_slab_west",
+          "minecraft:material_instances": {
+            "side": {
+              "texture": "chiselsandbits:acacia_leaves",
+              "render_method": "alpha_test",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "top": {
+              "texture": "chiselsandbits:acacia_leaves",
+              "render_method": "alpha_test",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "bottom": {
+              "texture": "chiselsandbits:acacia_leaves",
+              "render_method": "alpha_test",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            }
+          },
+          "minecraft:collision_box": {
+            "origin": [
+              -8,
+              -8,
+              -8
+            ],
+            "size": [
+              8,
+              16,
+              16
+            ]
+          },
+          "minecraft:selection_box": {
+            "origin": [
+              -8,
+              -8,
+              -8
+            ],
+            "size": [
+              8,
+              16,
+              16
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('chiselsandbits:material') == 5",
+        "components": {
+          "minecraft:geometry": "geometry.chiseled_leaves_full",
+          "minecraft:material_instances": {
+            "side": {
+              "texture": "chiselsandbits:big_oak_leaves",
+              "render_method": "alpha_test",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "top": {
+              "texture": "chiselsandbits:big_oak_leaves",
+              "render_method": "alpha_test",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "bottom": {
+              "texture": "chiselsandbits:big_oak_leaves",
+              "render_method": "alpha_test",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            }
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('chiselsandbits:material') == 5 && q.block_state('chiselsandbits:shape') == 'slab_bottom'",
+        "components": {
+          "minecraft:geometry": "geometry.chiseled_leaves_slab_bottom",
+          "minecraft:material_instances": {
+            "side": {
+              "texture": "chiselsandbits:big_oak_leaves",
+              "render_method": "alpha_test",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "top": {
+              "texture": "chiselsandbits:big_oak_leaves",
+              "render_method": "alpha_test",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "bottom": {
+              "texture": "chiselsandbits:big_oak_leaves",
+              "render_method": "alpha_test",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            }
+          },
+          "minecraft:collision_box": {
+            "origin": [
+              -8,
+              -8,
+              -8
+            ],
+            "size": [
+              16,
+              8,
+              16
+            ]
+          },
+          "minecraft:selection_box": {
+            "origin": [
+              -8,
+              -8,
+              -8
+            ],
+            "size": [
+              16,
+              8,
+              16
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('chiselsandbits:material') == 5 && q.block_state('chiselsandbits:shape') == 'slab_top'",
+        "components": {
+          "minecraft:geometry": "geometry.chiseled_leaves_slab_top",
+          "minecraft:material_instances": {
+            "side": {
+              "texture": "chiselsandbits:big_oak_leaves",
+              "render_method": "alpha_test",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "top": {
+              "texture": "chiselsandbits:big_oak_leaves",
+              "render_method": "alpha_test",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "bottom": {
+              "texture": "chiselsandbits:big_oak_leaves",
+              "render_method": "alpha_test",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            }
+          },
+          "minecraft:collision_box": {
+            "origin": [
+              -8,
+              0,
+              -8
+            ],
+            "size": [
+              16,
+              8,
+              16
+            ]
+          },
+          "minecraft:selection_box": {
+            "origin": [
+              -8,
+              0,
+              -8
+            ],
+            "size": [
+              16,
+              8,
+              16
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('chiselsandbits:material') == 5 && q.block_state('chiselsandbits:shape') == 'slab_north'",
+        "components": {
+          "minecraft:geometry": "geometry.chiseled_leaves_slab_north",
+          "minecraft:material_instances": {
+            "side": {
+              "texture": "chiselsandbits:big_oak_leaves",
+              "render_method": "alpha_test",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "top": {
+              "texture": "chiselsandbits:big_oak_leaves",
+              "render_method": "alpha_test",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "bottom": {
+              "texture": "chiselsandbits:big_oak_leaves",
+              "render_method": "alpha_test",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            }
+          },
+          "minecraft:collision_box": {
+            "origin": [
+              -8,
+              -8,
+              -8
+            ],
+            "size": [
+              16,
+              16,
+              8
+            ]
+          },
+          "minecraft:selection_box": {
+            "origin": [
+              -8,
+              -8,
+              -8
+            ],
+            "size": [
+              16,
+              16,
+              8
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('chiselsandbits:material') == 5 && q.block_state('chiselsandbits:shape') == 'slab_south'",
+        "components": {
+          "minecraft:geometry": "geometry.chiseled_leaves_slab_south",
+          "minecraft:material_instances": {
+            "side": {
+              "texture": "chiselsandbits:big_oak_leaves",
+              "render_method": "alpha_test",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "top": {
+              "texture": "chiselsandbits:big_oak_leaves",
+              "render_method": "alpha_test",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "bottom": {
+              "texture": "chiselsandbits:big_oak_leaves",
+              "render_method": "alpha_test",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            }
+          },
+          "minecraft:collision_box": {
+            "origin": [
+              -8,
+              -8,
+              0
+            ],
+            "size": [
+              16,
+              16,
+              8
+            ]
+          },
+          "minecraft:selection_box": {
+            "origin": [
+              -8,
+              -8,
+              0
+            ],
+            "size": [
+              16,
+              16,
+              8
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('chiselsandbits:material') == 5 && q.block_state('chiselsandbits:shape') == 'slab_east'",
+        "components": {
+          "minecraft:geometry": "geometry.chiseled_leaves_slab_east",
+          "minecraft:material_instances": {
+            "side": {
+              "texture": "chiselsandbits:big_oak_leaves",
+              "render_method": "alpha_test",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "top": {
+              "texture": "chiselsandbits:big_oak_leaves",
+              "render_method": "alpha_test",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "bottom": {
+              "texture": "chiselsandbits:big_oak_leaves",
+              "render_method": "alpha_test",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            }
+          },
+          "minecraft:collision_box": {
+            "origin": [
+              0,
+              -8,
+              -8
+            ],
+            "size": [
+              8,
+              16,
+              16
+            ]
+          },
+          "minecraft:selection_box": {
+            "origin": [
+              0,
+              -8,
+              -8
+            ],
+            "size": [
+              8,
+              16,
+              16
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('chiselsandbits:material') == 5 && q.block_state('chiselsandbits:shape') == 'slab_west'",
+        "components": {
+          "minecraft:geometry": "geometry.chiseled_leaves_slab_west",
+          "minecraft:material_instances": {
+            "side": {
+              "texture": "chiselsandbits:big_oak_leaves",
+              "render_method": "alpha_test",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "top": {
+              "texture": "chiselsandbits:big_oak_leaves",
+              "render_method": "alpha_test",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "bottom": {
+              "texture": "chiselsandbits:big_oak_leaves",
+              "render_method": "alpha_test",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            }
+          },
+          "minecraft:collision_box": {
+            "origin": [
+              -8,
+              -8,
+              -8
+            ],
+            "size": [
+              8,
+              16,
+              16
+            ]
+          },
+          "minecraft:selection_box": {
+            "origin": [
+              -8,
+              -8,
+              -8
+            ],
+            "size": [
+              8,
+              16,
+              16
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('chiselsandbits:material') == 6",
+        "components": {
+          "minecraft:geometry": "geometry.chiseled_leaves_full",
+          "minecraft:material_instances": {
+            "side": {
+              "texture": "chiselsandbits:mangrove_leaves",
+              "render_method": "alpha_test",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "top": {
+              "texture": "chiselsandbits:mangrove_leaves",
+              "render_method": "alpha_test",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "bottom": {
+              "texture": "chiselsandbits:mangrove_leaves",
+              "render_method": "alpha_test",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            }
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('chiselsandbits:material') == 6 && q.block_state('chiselsandbits:shape') == 'slab_bottom'",
+        "components": {
+          "minecraft:geometry": "geometry.chiseled_leaves_slab_bottom",
+          "minecraft:material_instances": {
+            "side": {
+              "texture": "chiselsandbits:mangrove_leaves",
+              "render_method": "alpha_test",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "top": {
+              "texture": "chiselsandbits:mangrove_leaves",
+              "render_method": "alpha_test",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "bottom": {
+              "texture": "chiselsandbits:mangrove_leaves",
+              "render_method": "alpha_test",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            }
+          },
+          "minecraft:collision_box": {
+            "origin": [
+              -8,
+              -8,
+              -8
+            ],
+            "size": [
+              16,
+              8,
+              16
+            ]
+          },
+          "minecraft:selection_box": {
+            "origin": [
+              -8,
+              -8,
+              -8
+            ],
+            "size": [
+              16,
+              8,
+              16
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('chiselsandbits:material') == 6 && q.block_state('chiselsandbits:shape') == 'slab_top'",
+        "components": {
+          "minecraft:geometry": "geometry.chiseled_leaves_slab_top",
+          "minecraft:material_instances": {
+            "side": {
+              "texture": "chiselsandbits:mangrove_leaves",
+              "render_method": "alpha_test",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "top": {
+              "texture": "chiselsandbits:mangrove_leaves",
+              "render_method": "alpha_test",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "bottom": {
+              "texture": "chiselsandbits:mangrove_leaves",
+              "render_method": "alpha_test",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            }
+          },
+          "minecraft:collision_box": {
+            "origin": [
+              -8,
+              0,
+              -8
+            ],
+            "size": [
+              16,
+              8,
+              16
+            ]
+          },
+          "minecraft:selection_box": {
+            "origin": [
+              -8,
+              0,
+              -8
+            ],
+            "size": [
+              16,
+              8,
+              16
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('chiselsandbits:material') == 6 && q.block_state('chiselsandbits:shape') == 'slab_north'",
+        "components": {
+          "minecraft:geometry": "geometry.chiseled_leaves_slab_north",
+          "minecraft:material_instances": {
+            "side": {
+              "texture": "chiselsandbits:mangrove_leaves",
+              "render_method": "alpha_test",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "top": {
+              "texture": "chiselsandbits:mangrove_leaves",
+              "render_method": "alpha_test",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "bottom": {
+              "texture": "chiselsandbits:mangrove_leaves",
+              "render_method": "alpha_test",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            }
+          },
+          "minecraft:collision_box": {
+            "origin": [
+              -8,
+              -8,
+              -8
+            ],
+            "size": [
+              16,
+              16,
+              8
+            ]
+          },
+          "minecraft:selection_box": {
+            "origin": [
+              -8,
+              -8,
+              -8
+            ],
+            "size": [
+              16,
+              16,
+              8
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('chiselsandbits:material') == 6 && q.block_state('chiselsandbits:shape') == 'slab_south'",
+        "components": {
+          "minecraft:geometry": "geometry.chiseled_leaves_slab_south",
+          "minecraft:material_instances": {
+            "side": {
+              "texture": "chiselsandbits:mangrove_leaves",
+              "render_method": "alpha_test",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "top": {
+              "texture": "chiselsandbits:mangrove_leaves",
+              "render_method": "alpha_test",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "bottom": {
+              "texture": "chiselsandbits:mangrove_leaves",
+              "render_method": "alpha_test",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            }
+          },
+          "minecraft:collision_box": {
+            "origin": [
+              -8,
+              -8,
+              0
+            ],
+            "size": [
+              16,
+              16,
+              8
+            ]
+          },
+          "minecraft:selection_box": {
+            "origin": [
+              -8,
+              -8,
+              0
+            ],
+            "size": [
+              16,
+              16,
+              8
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('chiselsandbits:material') == 6 && q.block_state('chiselsandbits:shape') == 'slab_east'",
+        "components": {
+          "minecraft:geometry": "geometry.chiseled_leaves_slab_east",
+          "minecraft:material_instances": {
+            "side": {
+              "texture": "chiselsandbits:mangrove_leaves",
+              "render_method": "alpha_test",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "top": {
+              "texture": "chiselsandbits:mangrove_leaves",
+              "render_method": "alpha_test",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "bottom": {
+              "texture": "chiselsandbits:mangrove_leaves",
+              "render_method": "alpha_test",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            }
+          },
+          "minecraft:collision_box": {
+            "origin": [
+              0,
+              -8,
+              -8
+            ],
+            "size": [
+              8,
+              16,
+              16
+            ]
+          },
+          "minecraft:selection_box": {
+            "origin": [
+              0,
+              -8,
+              -8
+            ],
+            "size": [
+              8,
+              16,
+              16
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('chiselsandbits:material') == 6 && q.block_state('chiselsandbits:shape') == 'slab_west'",
+        "components": {
+          "minecraft:geometry": "geometry.chiseled_leaves_slab_west",
+          "minecraft:material_instances": {
+            "side": {
+              "texture": "chiselsandbits:mangrove_leaves",
+              "render_method": "alpha_test",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "top": {
+              "texture": "chiselsandbits:mangrove_leaves",
+              "render_method": "alpha_test",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "bottom": {
+              "texture": "chiselsandbits:mangrove_leaves",
+              "render_method": "alpha_test",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            }
+          },
+          "minecraft:collision_box": {
+            "origin": [
+              -8,
+              -8,
+              -8
+            ],
+            "size": [
+              8,
+              16,
+              16
+            ]
+          },
+          "minecraft:selection_box": {
+            "origin": [
+              -8,
+              -8,
+              -8
+            ],
+            "size": [
+              8,
+              16,
+              16
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('chiselsandbits:material') == 7",
+        "components": {
+          "minecraft:geometry": "geometry.chiseled_leaves_full",
+          "minecraft:material_instances": {
+            "side": {
+              "texture": "chiselsandbits:cherry_leaves",
+              "render_method": "alpha_test",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "top": {
+              "texture": "chiselsandbits:cherry_leaves",
+              "render_method": "alpha_test",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "bottom": {
+              "texture": "chiselsandbits:cherry_leaves",
+              "render_method": "alpha_test",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            }
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('chiselsandbits:material') == 7 && q.block_state('chiselsandbits:shape') == 'slab_bottom'",
+        "components": {
+          "minecraft:geometry": "geometry.chiseled_leaves_slab_bottom",
+          "minecraft:material_instances": {
+            "side": {
+              "texture": "chiselsandbits:cherry_leaves",
+              "render_method": "alpha_test",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "top": {
+              "texture": "chiselsandbits:cherry_leaves",
+              "render_method": "alpha_test",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "bottom": {
+              "texture": "chiselsandbits:cherry_leaves",
+              "render_method": "alpha_test",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            }
+          },
+          "minecraft:collision_box": {
+            "origin": [
+              -8,
+              -8,
+              -8
+            ],
+            "size": [
+              16,
+              8,
+              16
+            ]
+          },
+          "minecraft:selection_box": {
+            "origin": [
+              -8,
+              -8,
+              -8
+            ],
+            "size": [
+              16,
+              8,
+              16
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('chiselsandbits:material') == 7 && q.block_state('chiselsandbits:shape') == 'slab_top'",
+        "components": {
+          "minecraft:geometry": "geometry.chiseled_leaves_slab_top",
+          "minecraft:material_instances": {
+            "side": {
+              "texture": "chiselsandbits:cherry_leaves",
+              "render_method": "alpha_test",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "top": {
+              "texture": "chiselsandbits:cherry_leaves",
+              "render_method": "alpha_test",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "bottom": {
+              "texture": "chiselsandbits:cherry_leaves",
+              "render_method": "alpha_test",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            }
+          },
+          "minecraft:collision_box": {
+            "origin": [
+              -8,
+              0,
+              -8
+            ],
+            "size": [
+              16,
+              8,
+              16
+            ]
+          },
+          "minecraft:selection_box": {
+            "origin": [
+              -8,
+              0,
+              -8
+            ],
+            "size": [
+              16,
+              8,
+              16
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('chiselsandbits:material') == 7 && q.block_state('chiselsandbits:shape') == 'slab_north'",
+        "components": {
+          "minecraft:geometry": "geometry.chiseled_leaves_slab_north",
+          "minecraft:material_instances": {
+            "side": {
+              "texture": "chiselsandbits:cherry_leaves",
+              "render_method": "alpha_test",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "top": {
+              "texture": "chiselsandbits:cherry_leaves",
+              "render_method": "alpha_test",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "bottom": {
+              "texture": "chiselsandbits:cherry_leaves",
+              "render_method": "alpha_test",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            }
+          },
+          "minecraft:collision_box": {
+            "origin": [
+              -8,
+              -8,
+              -8
+            ],
+            "size": [
+              16,
+              16,
+              8
+            ]
+          },
+          "minecraft:selection_box": {
+            "origin": [
+              -8,
+              -8,
+              -8
+            ],
+            "size": [
+              16,
+              16,
+              8
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('chiselsandbits:material') == 7 && q.block_state('chiselsandbits:shape') == 'slab_south'",
+        "components": {
+          "minecraft:geometry": "geometry.chiseled_leaves_slab_south",
+          "minecraft:material_instances": {
+            "side": {
+              "texture": "chiselsandbits:cherry_leaves",
+              "render_method": "alpha_test",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "top": {
+              "texture": "chiselsandbits:cherry_leaves",
+              "render_method": "alpha_test",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "bottom": {
+              "texture": "chiselsandbits:cherry_leaves",
+              "render_method": "alpha_test",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            }
+          },
+          "minecraft:collision_box": {
+            "origin": [
+              -8,
+              -8,
+              0
+            ],
+            "size": [
+              16,
+              16,
+              8
+            ]
+          },
+          "minecraft:selection_box": {
+            "origin": [
+              -8,
+              -8,
+              0
+            ],
+            "size": [
+              16,
+              16,
+              8
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('chiselsandbits:material') == 7 && q.block_state('chiselsandbits:shape') == 'slab_east'",
+        "components": {
+          "minecraft:geometry": "geometry.chiseled_leaves_slab_east",
+          "minecraft:material_instances": {
+            "side": {
+              "texture": "chiselsandbits:cherry_leaves",
+              "render_method": "alpha_test",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "top": {
+              "texture": "chiselsandbits:cherry_leaves",
+              "render_method": "alpha_test",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "bottom": {
+              "texture": "chiselsandbits:cherry_leaves",
+              "render_method": "alpha_test",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            }
+          },
+          "minecraft:collision_box": {
+            "origin": [
+              0,
+              -8,
+              -8
+            ],
+            "size": [
+              8,
+              16,
+              16
+            ]
+          },
+          "minecraft:selection_box": {
+            "origin": [
+              0,
+              -8,
+              -8
+            ],
+            "size": [
+              8,
+              16,
+              16
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('chiselsandbits:material') == 7 && q.block_state('chiselsandbits:shape') == 'slab_west'",
+        "components": {
+          "minecraft:geometry": "geometry.chiseled_leaves_slab_west",
+          "minecraft:material_instances": {
+            "side": {
+              "texture": "chiselsandbits:cherry_leaves",
+              "render_method": "alpha_test",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "top": {
+              "texture": "chiselsandbits:cherry_leaves",
+              "render_method": "alpha_test",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "bottom": {
+              "texture": "chiselsandbits:cherry_leaves",
+              "render_method": "alpha_test",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            }
+          },
+          "minecraft:collision_box": {
+            "origin": [
+              -8,
+              -8,
+              -8
+            ],
+            "size": [
+              8,
+              16,
+              16
+            ]
+          },
+          "minecraft:selection_box": {
+            "origin": [
+              -8,
+              -8,
+              -8
+            ],
+            "size": [
+              8,
+              16,
+              16
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('chiselsandbits:material') == 8",
+        "components": {
+          "minecraft:geometry": "geometry.chiseled_leaves_full",
+          "minecraft:material_instances": {
+            "side": {
+              "texture": "chiselsandbits:pale_oak_leaves",
+              "render_method": "alpha_test",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "top": {
+              "texture": "chiselsandbits:pale_oak_leaves",
+              "render_method": "alpha_test",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "bottom": {
+              "texture": "chiselsandbits:pale_oak_leaves",
+              "render_method": "alpha_test",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            }
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('chiselsandbits:material') == 8 && q.block_state('chiselsandbits:shape') == 'slab_bottom'",
+        "components": {
+          "minecraft:geometry": "geometry.chiseled_leaves_slab_bottom",
+          "minecraft:material_instances": {
+            "side": {
+              "texture": "chiselsandbits:pale_oak_leaves",
+              "render_method": "alpha_test",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "top": {
+              "texture": "chiselsandbits:pale_oak_leaves",
+              "render_method": "alpha_test",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "bottom": {
+              "texture": "chiselsandbits:pale_oak_leaves",
+              "render_method": "alpha_test",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            }
+          },
+          "minecraft:collision_box": {
+            "origin": [
+              -8,
+              -8,
+              -8
+            ],
+            "size": [
+              16,
+              8,
+              16
+            ]
+          },
+          "minecraft:selection_box": {
+            "origin": [
+              -8,
+              -8,
+              -8
+            ],
+            "size": [
+              16,
+              8,
+              16
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('chiselsandbits:material') == 8 && q.block_state('chiselsandbits:shape') == 'slab_top'",
+        "components": {
+          "minecraft:geometry": "geometry.chiseled_leaves_slab_top",
+          "minecraft:material_instances": {
+            "side": {
+              "texture": "chiselsandbits:pale_oak_leaves",
+              "render_method": "alpha_test",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "top": {
+              "texture": "chiselsandbits:pale_oak_leaves",
+              "render_method": "alpha_test",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "bottom": {
+              "texture": "chiselsandbits:pale_oak_leaves",
+              "render_method": "alpha_test",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            }
+          },
+          "minecraft:collision_box": {
+            "origin": [
+              -8,
+              0,
+              -8
+            ],
+            "size": [
+              16,
+              8,
+              16
+            ]
+          },
+          "minecraft:selection_box": {
+            "origin": [
+              -8,
+              0,
+              -8
+            ],
+            "size": [
+              16,
+              8,
+              16
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('chiselsandbits:material') == 8 && q.block_state('chiselsandbits:shape') == 'slab_north'",
+        "components": {
+          "minecraft:geometry": "geometry.chiseled_leaves_slab_north",
+          "minecraft:material_instances": {
+            "side": {
+              "texture": "chiselsandbits:pale_oak_leaves",
+              "render_method": "alpha_test",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "top": {
+              "texture": "chiselsandbits:pale_oak_leaves",
+              "render_method": "alpha_test",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "bottom": {
+              "texture": "chiselsandbits:pale_oak_leaves",
+              "render_method": "alpha_test",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            }
+          },
+          "minecraft:collision_box": {
+            "origin": [
+              -8,
+              -8,
+              -8
+            ],
+            "size": [
+              16,
+              16,
+              8
+            ]
+          },
+          "minecraft:selection_box": {
+            "origin": [
+              -8,
+              -8,
+              -8
+            ],
+            "size": [
+              16,
+              16,
+              8
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('chiselsandbits:material') == 8 && q.block_state('chiselsandbits:shape') == 'slab_south'",
+        "components": {
+          "minecraft:geometry": "geometry.chiseled_leaves_slab_south",
+          "minecraft:material_instances": {
+            "side": {
+              "texture": "chiselsandbits:pale_oak_leaves",
+              "render_method": "alpha_test",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "top": {
+              "texture": "chiselsandbits:pale_oak_leaves",
+              "render_method": "alpha_test",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "bottom": {
+              "texture": "chiselsandbits:pale_oak_leaves",
+              "render_method": "alpha_test",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            }
+          },
+          "minecraft:collision_box": {
+            "origin": [
+              -8,
+              -8,
+              0
+            ],
+            "size": [
+              16,
+              16,
+              8
+            ]
+          },
+          "minecraft:selection_box": {
+            "origin": [
+              -8,
+              -8,
+              0
+            ],
+            "size": [
+              16,
+              16,
+              8
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('chiselsandbits:material') == 8 && q.block_state('chiselsandbits:shape') == 'slab_east'",
+        "components": {
+          "minecraft:geometry": "geometry.chiseled_leaves_slab_east",
+          "minecraft:material_instances": {
+            "side": {
+              "texture": "chiselsandbits:pale_oak_leaves",
+              "render_method": "alpha_test",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "top": {
+              "texture": "chiselsandbits:pale_oak_leaves",
+              "render_method": "alpha_test",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "bottom": {
+              "texture": "chiselsandbits:pale_oak_leaves",
+              "render_method": "alpha_test",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            }
+          },
+          "minecraft:collision_box": {
+            "origin": [
+              0,
+              -8,
+              -8
+            ],
+            "size": [
+              8,
+              16,
+              16
+            ]
+          },
+          "minecraft:selection_box": {
+            "origin": [
+              0,
+              -8,
+              -8
+            ],
+            "size": [
+              8,
+              16,
+              16
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('chiselsandbits:material') == 8 && q.block_state('chiselsandbits:shape') == 'slab_west'",
+        "components": {
+          "minecraft:geometry": "geometry.chiseled_leaves_slab_west",
+          "minecraft:material_instances": {
+            "side": {
+              "texture": "chiselsandbits:pale_oak_leaves",
+              "render_method": "alpha_test",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "top": {
+              "texture": "chiselsandbits:pale_oak_leaves",
+              "render_method": "alpha_test",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "bottom": {
+              "texture": "chiselsandbits:pale_oak_leaves",
+              "render_method": "alpha_test",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            }
+          },
+          "minecraft:collision_box": {
+            "origin": [
+              -8,
+              -8,
+              -8
+            ],
+            "size": [
+              8,
+              16,
+              16
+            ]
+          },
+          "minecraft:selection_box": {
+            "origin": [
+              -8,
+              -8,
+              -8
+            ],
+            "size": [
+              8,
+              16,
+              16
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('chiselsandbits:material') == 9",
+        "components": {
+          "minecraft:geometry": "geometry.chiseled_leaves_full",
+          "minecraft:material_instances": {
+            "side": {
+              "texture": "chiselsandbits:azalea_leaves",
+              "render_method": "alpha_test",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "top": {
+              "texture": "chiselsandbits:azalea_leaves",
+              "render_method": "alpha_test",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "bottom": {
+              "texture": "chiselsandbits:azalea_leaves",
+              "render_method": "alpha_test",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            }
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('chiselsandbits:material') == 9 && q.block_state('chiselsandbits:shape') == 'slab_bottom'",
+        "components": {
+          "minecraft:geometry": "geometry.chiseled_leaves_slab_bottom",
+          "minecraft:material_instances": {
+            "side": {
+              "texture": "chiselsandbits:azalea_leaves",
+              "render_method": "alpha_test",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "top": {
+              "texture": "chiselsandbits:azalea_leaves",
+              "render_method": "alpha_test",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "bottom": {
+              "texture": "chiselsandbits:azalea_leaves",
+              "render_method": "alpha_test",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            }
+          },
+          "minecraft:collision_box": {
+            "origin": [
+              -8,
+              -8,
+              -8
+            ],
+            "size": [
+              16,
+              8,
+              16
+            ]
+          },
+          "minecraft:selection_box": {
+            "origin": [
+              -8,
+              -8,
+              -8
+            ],
+            "size": [
+              16,
+              8,
+              16
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('chiselsandbits:material') == 9 && q.block_state('chiselsandbits:shape') == 'slab_top'",
+        "components": {
+          "minecraft:geometry": "geometry.chiseled_leaves_slab_top",
+          "minecraft:material_instances": {
+            "side": {
+              "texture": "chiselsandbits:azalea_leaves",
+              "render_method": "alpha_test",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "top": {
+              "texture": "chiselsandbits:azalea_leaves",
+              "render_method": "alpha_test",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "bottom": {
+              "texture": "chiselsandbits:azalea_leaves",
+              "render_method": "alpha_test",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            }
+          },
+          "minecraft:collision_box": {
+            "origin": [
+              -8,
+              0,
+              -8
+            ],
+            "size": [
+              16,
+              8,
+              16
+            ]
+          },
+          "minecraft:selection_box": {
+            "origin": [
+              -8,
+              0,
+              -8
+            ],
+            "size": [
+              16,
+              8,
+              16
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('chiselsandbits:material') == 9 && q.block_state('chiselsandbits:shape') == 'slab_north'",
+        "components": {
+          "minecraft:geometry": "geometry.chiseled_leaves_slab_north",
+          "minecraft:material_instances": {
+            "side": {
+              "texture": "chiselsandbits:azalea_leaves",
+              "render_method": "alpha_test",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "top": {
+              "texture": "chiselsandbits:azalea_leaves",
+              "render_method": "alpha_test",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "bottom": {
+              "texture": "chiselsandbits:azalea_leaves",
+              "render_method": "alpha_test",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            }
+          },
+          "minecraft:collision_box": {
+            "origin": [
+              -8,
+              -8,
+              -8
+            ],
+            "size": [
+              16,
+              16,
+              8
+            ]
+          },
+          "minecraft:selection_box": {
+            "origin": [
+              -8,
+              -8,
+              -8
+            ],
+            "size": [
+              16,
+              16,
+              8
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('chiselsandbits:material') == 9 && q.block_state('chiselsandbits:shape') == 'slab_south'",
+        "components": {
+          "minecraft:geometry": "geometry.chiseled_leaves_slab_south",
+          "minecraft:material_instances": {
+            "side": {
+              "texture": "chiselsandbits:azalea_leaves",
+              "render_method": "alpha_test",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "top": {
+              "texture": "chiselsandbits:azalea_leaves",
+              "render_method": "alpha_test",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "bottom": {
+              "texture": "chiselsandbits:azalea_leaves",
+              "render_method": "alpha_test",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            }
+          },
+          "minecraft:collision_box": {
+            "origin": [
+              -8,
+              -8,
+              0
+            ],
+            "size": [
+              16,
+              16,
+              8
+            ]
+          },
+          "minecraft:selection_box": {
+            "origin": [
+              -8,
+              -8,
+              0
+            ],
+            "size": [
+              16,
+              16,
+              8
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('chiselsandbits:material') == 9 && q.block_state('chiselsandbits:shape') == 'slab_east'",
+        "components": {
+          "minecraft:geometry": "geometry.chiseled_leaves_slab_east",
+          "minecraft:material_instances": {
+            "side": {
+              "texture": "chiselsandbits:azalea_leaves",
+              "render_method": "alpha_test",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "top": {
+              "texture": "chiselsandbits:azalea_leaves",
+              "render_method": "alpha_test",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "bottom": {
+              "texture": "chiselsandbits:azalea_leaves",
+              "render_method": "alpha_test",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            }
+          },
+          "minecraft:collision_box": {
+            "origin": [
+              0,
+              -8,
+              -8
+            ],
+            "size": [
+              8,
+              16,
+              16
+            ]
+          },
+          "minecraft:selection_box": {
+            "origin": [
+              0,
+              -8,
+              -8
+            ],
+            "size": [
+              8,
+              16,
+              16
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('chiselsandbits:material') == 9 && q.block_state('chiselsandbits:shape') == 'slab_west'",
+        "components": {
+          "minecraft:geometry": "geometry.chiseled_leaves_slab_west",
+          "minecraft:material_instances": {
+            "side": {
+              "texture": "chiselsandbits:azalea_leaves",
+              "render_method": "alpha_test",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "top": {
+              "texture": "chiselsandbits:azalea_leaves",
+              "render_method": "alpha_test",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "bottom": {
+              "texture": "chiselsandbits:azalea_leaves",
+              "render_method": "alpha_test",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            }
+          },
+          "minecraft:collision_box": {
+            "origin": [
+              -8,
+              -8,
+              -8
+            ],
+            "size": [
+              8,
+              16,
+              16
+            ]
+          },
+          "minecraft:selection_box": {
+            "origin": [
+              -8,
+              -8,
+              -8
+            ],
+            "size": [
+              8,
+              16,
+              16
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('chiselsandbits:material') == 10",
+        "components": {
+          "minecraft:geometry": "geometry.chiseled_leaves_full",
+          "minecraft:material_instances": {
+            "side": {
+              "texture": "chiselsandbits:azalea_leaves_flowered",
+              "render_method": "alpha_test",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "top": {
+              "texture": "chiselsandbits:azalea_leaves_flowered",
+              "render_method": "alpha_test",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "bottom": {
+              "texture": "chiselsandbits:azalea_leaves_flowered",
+              "render_method": "alpha_test",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            }
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('chiselsandbits:material') == 10 && q.block_state('chiselsandbits:shape') == 'slab_bottom'",
+        "components": {
+          "minecraft:geometry": "geometry.chiseled_leaves_slab_bottom",
+          "minecraft:material_instances": {
+            "side": {
+              "texture": "chiselsandbits:azalea_leaves_flowered",
+              "render_method": "alpha_test",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "top": {
+              "texture": "chiselsandbits:azalea_leaves_flowered",
+              "render_method": "alpha_test",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "bottom": {
+              "texture": "chiselsandbits:azalea_leaves_flowered",
+              "render_method": "alpha_test",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            }
+          },
+          "minecraft:collision_box": {
+            "origin": [
+              -8,
+              -8,
+              -8
+            ],
+            "size": [
+              16,
+              8,
+              16
+            ]
+          },
+          "minecraft:selection_box": {
+            "origin": [
+              -8,
+              -8,
+              -8
+            ],
+            "size": [
+              16,
+              8,
+              16
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('chiselsandbits:material') == 10 && q.block_state('chiselsandbits:shape') == 'slab_top'",
+        "components": {
+          "minecraft:geometry": "geometry.chiseled_leaves_slab_top",
+          "minecraft:material_instances": {
+            "side": {
+              "texture": "chiselsandbits:azalea_leaves_flowered",
+              "render_method": "alpha_test",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "top": {
+              "texture": "chiselsandbits:azalea_leaves_flowered",
+              "render_method": "alpha_test",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "bottom": {
+              "texture": "chiselsandbits:azalea_leaves_flowered",
+              "render_method": "alpha_test",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            }
+          },
+          "minecraft:collision_box": {
+            "origin": [
+              -8,
+              0,
+              -8
+            ],
+            "size": [
+              16,
+              8,
+              16
+            ]
+          },
+          "minecraft:selection_box": {
+            "origin": [
+              -8,
+              0,
+              -8
+            ],
+            "size": [
+              16,
+              8,
+              16
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('chiselsandbits:material') == 10 && q.block_state('chiselsandbits:shape') == 'slab_north'",
+        "components": {
+          "minecraft:geometry": "geometry.chiseled_leaves_slab_north",
+          "minecraft:material_instances": {
+            "side": {
+              "texture": "chiselsandbits:azalea_leaves_flowered",
+              "render_method": "alpha_test",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "top": {
+              "texture": "chiselsandbits:azalea_leaves_flowered",
+              "render_method": "alpha_test",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "bottom": {
+              "texture": "chiselsandbits:azalea_leaves_flowered",
+              "render_method": "alpha_test",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            }
+          },
+          "minecraft:collision_box": {
+            "origin": [
+              -8,
+              -8,
+              -8
+            ],
+            "size": [
+              16,
+              16,
+              8
+            ]
+          },
+          "minecraft:selection_box": {
+            "origin": [
+              -8,
+              -8,
+              -8
+            ],
+            "size": [
+              16,
+              16,
+              8
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('chiselsandbits:material') == 10 && q.block_state('chiselsandbits:shape') == 'slab_south'",
+        "components": {
+          "minecraft:geometry": "geometry.chiseled_leaves_slab_south",
+          "minecraft:material_instances": {
+            "side": {
+              "texture": "chiselsandbits:azalea_leaves_flowered",
+              "render_method": "alpha_test",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "top": {
+              "texture": "chiselsandbits:azalea_leaves_flowered",
+              "render_method": "alpha_test",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "bottom": {
+              "texture": "chiselsandbits:azalea_leaves_flowered",
+              "render_method": "alpha_test",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            }
+          },
+          "minecraft:collision_box": {
+            "origin": [
+              -8,
+              -8,
+              0
+            ],
+            "size": [
+              16,
+              16,
+              8
+            ]
+          },
+          "minecraft:selection_box": {
+            "origin": [
+              -8,
+              -8,
+              0
+            ],
+            "size": [
+              16,
+              16,
+              8
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('chiselsandbits:material') == 10 && q.block_state('chiselsandbits:shape') == 'slab_east'",
+        "components": {
+          "minecraft:geometry": "geometry.chiseled_leaves_slab_east",
+          "minecraft:material_instances": {
+            "side": {
+              "texture": "chiselsandbits:azalea_leaves_flowered",
+              "render_method": "alpha_test",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "top": {
+              "texture": "chiselsandbits:azalea_leaves_flowered",
+              "render_method": "alpha_test",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "bottom": {
+              "texture": "chiselsandbits:azalea_leaves_flowered",
+              "render_method": "alpha_test",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            }
+          },
+          "minecraft:collision_box": {
+            "origin": [
+              0,
+              -8,
+              -8
+            ],
+            "size": [
+              8,
+              16,
+              16
+            ]
+          },
+          "minecraft:selection_box": {
+            "origin": [
+              0,
+              -8,
+              -8
+            ],
+            "size": [
+              8,
+              16,
+              16
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('chiselsandbits:material') == 10 && q.block_state('chiselsandbits:shape') == 'slab_west'",
+        "components": {
+          "minecraft:geometry": "geometry.chiseled_leaves_slab_west",
+          "minecraft:material_instances": {
+            "side": {
+              "texture": "chiselsandbits:azalea_leaves_flowered",
+              "render_method": "alpha_test",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "top": {
+              "texture": "chiselsandbits:azalea_leaves_flowered",
+              "render_method": "alpha_test",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "bottom": {
+              "texture": "chiselsandbits:azalea_leaves_flowered",
+              "render_method": "alpha_test",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            }
+          },
+          "minecraft:collision_box": {
+            "origin": [
+              -8,
+              -8,
+              -8
+            ],
+            "size": [
+              8,
+              16,
+              16
+            ]
+          },
+          "minecraft:selection_box": {
+            "origin": [
+              -8,
+              -8,
+              -8
+            ],
+            "size": [
+              8,
+              16,
+              16
+            ]
+          }
+        }
+      }
+    ]
+  }
+}

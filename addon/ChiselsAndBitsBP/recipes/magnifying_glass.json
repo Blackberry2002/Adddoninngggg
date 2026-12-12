@@ -1,0 +1,24 @@
+{
+  "format_version": "1.12",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "chiselsandbits:magnifying_glass"
+    },
+    "pattern": [
+      "G",
+      "S"
+    ],
+    "key": {
+      "G": {
+        "item": "minecraft:glass"
+      },
+      "S": {
+        "item": "minecraft:stick"
+      }
+    },
+    "result": {
+      "item": "chiselsandbits:magnifying_glass",
+      "count": 1
+    }
+  }
+}

@@ -1,0 +1,716 @@
+{
+  "format_version": "1.21.0",
+  "minecraft:block": {
+    "description": {
+      "identifier": "chiselsandbits:chiseled_packed_ice",
+      "states": {
+        "chiselsandbits:material": [
+          0,
+          1
+        ],
+        "chiselsandbits:shape": [
+          "full",
+          "slab_bottom",
+          "slab_top",
+          "slab_north",
+          "slab_south",
+          "slab_east",
+          "slab_west"
+        ]
+      },
+      "menu_category": {
+        "category": "construction",
+        "group": "chiselsandbits:itemGroup.name.chiselsandbits_blocks"
+      }
+    },
+    "components": {
+      "minecraft:geometry": "geometry.chiseled_packed_ice_full",
+      "minecraft:material_instances": {
+        "side": {
+          "texture": "chiselsandbits:ice_packed",
+          "render_method": "opaque",
+          "face_dimming": true,
+          "ambient_occlusion": true
+        },
+        "top": {
+          "texture": "chiselsandbits:ice_packed",
+          "render_method": "opaque",
+          "face_dimming": true,
+          "ambient_occlusion": true
+        },
+        "bottom": {
+          "texture": "chiselsandbits:ice_packed",
+          "render_method": "opaque",
+          "face_dimming": true,
+          "ambient_occlusion": true
+        }
+      },
+      "minecraft:destructible_by_mining": {
+        "base_time_to_destroy": 1.5
+      },
+      "minecraft:destructible_by_explosion": {
+        "explosion_resistance": 3
+      },
+      "minecraft:map_color": "#b8e0f8",
+      "minecraft:light_dampening": 15,
+      "minecraft:sound": {
+        "sound": "glass"
+      },
+      "minecraft:loot": "loot_tables/blocks/chiseled_packed_ice.json"
+    },
+    "permutations": [
+      {
+        "condition": "q.block_state('chiselsandbits:material') == 0",
+        "components": {
+          "minecraft:geometry": "geometry.chiseled_packed_ice_full",
+          "minecraft:material_instances": {
+            "side": {
+              "texture": "chiselsandbits:ice_packed",
+              "render_method": "opaque",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "top": {
+              "texture": "chiselsandbits:ice_packed",
+              "render_method": "opaque",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "bottom": {
+              "texture": "chiselsandbits:ice_packed",
+              "render_method": "opaque",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            }
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('chiselsandbits:material') == 0 && q.block_state('chiselsandbits:shape') == 'slab_bottom'",
+        "components": {
+          "minecraft:geometry": "geometry.chiseled_packed_ice_slab_bottom",
+          "minecraft:material_instances": {
+            "side": {
+              "texture": "chiselsandbits:ice_packed",
+              "render_method": "opaque",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "top": {
+              "texture": "chiselsandbits:ice_packed",
+              "render_method": "opaque",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "bottom": {
+              "texture": "chiselsandbits:ice_packed",
+              "render_method": "opaque",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            }
+          },
+          "minecraft:collision_box": {
+            "origin": [
+              -8,
+              -8,
+              -8
+            ],
+            "size": [
+              16,
+              8,
+              16
+            ]
+          },
+          "minecraft:selection_box": {
+            "origin": [
+              -8,
+              -8,
+              -8
+            ],
+            "size": [
+              16,
+              8,
+              16
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('chiselsandbits:material') == 0 && q.block_state('chiselsandbits:shape') == 'slab_top'",
+        "components": {
+          "minecraft:geometry": "geometry.chiseled_packed_ice_slab_top",
+          "minecraft:material_instances": {
+            "side": {
+              "texture": "chiselsandbits:ice_packed",
+              "render_method": "opaque",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "top": {
+              "texture": "chiselsandbits:ice_packed",
+              "render_method": "opaque",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "bottom": {
+              "texture": "chiselsandbits:ice_packed",
+              "render_method": "opaque",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            }
+          },
+          "minecraft:collision_box": {
+            "origin": [
+              -8,
+              0,
+              -8
+            ],
+            "size": [
+              16,
+              8,
+              16
+            ]
+          },
+          "minecraft:selection_box": {
+            "origin": [
+              -8,
+              0,
+              -8
+            ],
+            "size": [
+              16,
+              8,
+              16
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('chiselsandbits:material') == 0 && q.block_state('chiselsandbits:shape') == 'slab_north'",
+        "components": {
+          "minecraft:geometry": "geometry.chiseled_packed_ice_slab_north",
+          "minecraft:material_instances": {
+            "side": {
+              "texture": "chiselsandbits:ice_packed",
+              "render_method": "opaque",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "top": {
+              "texture": "chiselsandbits:ice_packed",
+              "render_method": "opaque",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "bottom": {
+              "texture": "chiselsandbits:ice_packed",
+              "render_method": "opaque",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            }
+          },
+          "minecraft:collision_box": {
+            "origin": [
+              -8,
+              -8,
+              -8
+            ],
+            "size": [
+              16,
+              16,
+              8
+            ]
+          },
+          "minecraft:selection_box": {
+            "origin": [
+              -8,
+              -8,
+              -8
+            ],
+            "size": [
+              16,
+              16,
+              8
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('chiselsandbits:material') == 0 && q.block_state('chiselsandbits:shape') == 'slab_south'",
+        "components": {
+          "minecraft:geometry": "geometry.chiseled_packed_ice_slab_south",
+          "minecraft:material_instances": {
+            "side": {
+              "texture": "chiselsandbits:ice_packed",
+              "render_method": "opaque",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "top": {
+              "texture": "chiselsandbits:ice_packed",
+              "render_method": "opaque",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "bottom": {
+              "texture": "chiselsandbits:ice_packed",
+              "render_method": "opaque",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            }
+          },
+          "minecraft:collision_box": {
+            "origin": [
+              -8,
+              -8,
+              0
+            ],
+            "size": [
+              16,
+              16,
+              8
+            ]
+          },
+          "minecraft:selection_box": {
+            "origin": [
+              -8,
+              -8,
+              0
+            ],
+            "size": [
+              16,
+              16,
+              8
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('chiselsandbits:material') == 0 && q.block_state('chiselsandbits:shape') == 'slab_east'",
+        "components": {
+          "minecraft:geometry": "geometry.chiseled_packed_ice_slab_east",
+          "minecraft:material_instances": {
+            "side": {
+              "texture": "chiselsandbits:ice_packed",
+              "render_method": "opaque",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "top": {
+              "texture": "chiselsandbits:ice_packed",
+              "render_method": "opaque",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "bottom": {
+              "texture": "chiselsandbits:ice_packed",
+              "render_method": "opaque",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            }
+          },
+          "minecraft:collision_box": {
+            "origin": [
+              0,
+              -8,
+              -8
+            ],
+            "size": [
+              8,
+              16,
+              16
+            ]
+          },
+          "minecraft:selection_box": {
+            "origin": [
+              0,
+              -8,
+              -8
+            ],
+            "size": [
+              8,
+              16,
+              16
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('chiselsandbits:material') == 0 && q.block_state('chiselsandbits:shape') == 'slab_west'",
+        "components": {
+          "minecraft:geometry": "geometry.chiseled_packed_ice_slab_west",
+          "minecraft:material_instances": {
+            "side": {
+              "texture": "chiselsandbits:ice_packed",
+              "render_method": "opaque",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "top": {
+              "texture": "chiselsandbits:ice_packed",
+              "render_method": "opaque",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "bottom": {
+              "texture": "chiselsandbits:ice_packed",
+              "render_method": "opaque",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            }
+          },
+          "minecraft:collision_box": {
+            "origin": [
+              -8,
+              -8,
+              -8
+            ],
+            "size": [
+              8,
+              16,
+              16
+            ]
+          },
+          "minecraft:selection_box": {
+            "origin": [
+              -8,
+              -8,
+              -8
+            ],
+            "size": [
+              8,
+              16,
+              16
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('chiselsandbits:material') == 1",
+        "components": {
+          "minecraft:geometry": "geometry.chiseled_packed_ice_full",
+          "minecraft:material_instances": {
+            "side": {
+              "texture": "chiselsandbits:blue_ice",
+              "render_method": "opaque",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "top": {
+              "texture": "chiselsandbits:blue_ice",
+              "render_method": "opaque",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "bottom": {
+              "texture": "chiselsandbits:blue_ice",
+              "render_method": "opaque",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            }
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('chiselsandbits:material') == 1 && q.block_state('chiselsandbits:shape') == 'slab_bottom'",
+        "components": {
+          "minecraft:geometry": "geometry.chiseled_packed_ice_slab_bottom",
+          "minecraft:material_instances": {
+            "side": {
+              "texture": "chiselsandbits:blue_ice",
+              "render_method": "opaque",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "top": {
+              "texture": "chiselsandbits:blue_ice",
+              "render_method": "opaque",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "bottom": {
+              "texture": "chiselsandbits:blue_ice",
+              "render_method": "opaque",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            }
+          },
+          "minecraft:collision_box": {
+            "origin": [
+              -8,
+              -8,
+              -8
+            ],
+            "size": [
+              16,
+              8,
+              16
+            ]
+          },
+          "minecraft:selection_box": {
+            "origin": [
+              -8,
+              -8,
+              -8
+            ],
+            "size": [
+              16,
+              8,
+              16
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('chiselsandbits:material') == 1 && q.block_state('chiselsandbits:shape') == 'slab_top'",
+        "components": {
+          "minecraft:geometry": "geometry.chiseled_packed_ice_slab_top",
+          "minecraft:material_instances": {
+            "side": {
+              "texture": "chiselsandbits:blue_ice",
+              "render_method": "opaque",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "top": {
+              "texture": "chiselsandbits:blue_ice",
+              "render_method": "opaque",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "bottom": {
+              "texture": "chiselsandbits:blue_ice",
+              "render_method": "opaque",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            }
+          },
+          "minecraft:collision_box": {
+            "origin": [
+              -8,
+              0,
+              -8
+            ],
+            "size": [
+              16,
+              8,
+              16
+            ]
+          },
+          "minecraft:selection_box": {
+            "origin": [
+              -8,
+              0,
+              -8
+            ],
+            "size": [
+              16,
+              8,
+              16
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('chiselsandbits:material') == 1 && q.block_state('chiselsandbits:shape') == 'slab_north'",
+        "components": {
+          "minecraft:geometry": "geometry.chiseled_packed_ice_slab_north",
+          "minecraft:material_instances": {
+            "side": {
+              "texture": "chiselsandbits:blue_ice",
+              "render_method": "opaque",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "top": {
+              "texture": "chiselsandbits:blue_ice",
+              "render_method": "opaque",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "bottom": {
+              "texture": "chiselsandbits:blue_ice",
+              "render_method": "opaque",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            }
+          },
+          "minecraft:collision_box": {
+            "origin": [
+              -8,
+              -8,
+              -8
+            ],
+            "size": [
+              16,
+              16,
+              8
+            ]
+          },
+          "minecraft:selection_box": {
+            "origin": [
+              -8,
+              -8,
+              -8
+            ],
+            "size": [
+              16,
+              16,
+              8
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('chiselsandbits:material') == 1 && q.block_state('chiselsandbits:shape') == 'slab_south'",
+        "components": {
+          "minecraft:geometry": "geometry.chiseled_packed_ice_slab_south",
+          "minecraft:material_instances": {
+            "side": {
+              "texture": "chiselsandbits:blue_ice",
+              "render_method": "opaque",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "top": {
+              "texture": "chiselsandbits:blue_ice",
+              "render_method": "opaque",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "bottom": {
+              "texture": "chiselsandbits:blue_ice",
+              "render_method": "opaque",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            }
+          },
+          "minecraft:collision_box": {
+            "origin": [
+              -8,
+              -8,
+              0
+            ],
+            "size": [
+              16,
+              16,
+              8
+            ]
+          },
+          "minecraft:selection_box": {
+            "origin": [
+              -8,
+              -8,
+              0
+            ],
+            "size": [
+              16,
+              16,
+              8
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('chiselsandbits:material') == 1 && q.block_state('chiselsandbits:shape') == 'slab_east'",
+        "components": {
+          "minecraft:geometry": "geometry.chiseled_packed_ice_slab_east",
+          "minecraft:material_instances": {
+            "side": {
+              "texture": "chiselsandbits:blue_ice",
+              "render_method": "opaque",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "top": {
+              "texture": "chiselsandbits:blue_ice",
+              "render_method": "opaque",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "bottom": {
+              "texture": "chiselsandbits:blue_ice",
+              "render_method": "opaque",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            }
+          },
+          "minecraft:collision_box": {
+            "origin": [
+              0,
+              -8,
+              -8
+            ],
+            "size": [
+              8,
+              16,
+              16
+            ]
+          },
+          "minecraft:selection_box": {
+            "origin": [
+              0,
+              -8,
+              -8
+            ],
+            "size": [
+              8,
+              16,
+              16
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('chiselsandbits:material') == 1 && q.block_state('chiselsandbits:shape') == 'slab_west'",
+        "components": {
+          "minecraft:geometry": "geometry.chiseled_packed_ice_slab_west",
+          "minecraft:material_instances": {
+            "side": {
+              "texture": "chiselsandbits:blue_ice",
+              "render_method": "opaque",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "top": {
+              "texture": "chiselsandbits:blue_ice",
+              "render_method": "opaque",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "bottom": {
+              "texture": "chiselsandbits:blue_ice",
+              "render_method": "opaque",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            }
+          },
+          "minecraft:collision_box": {
+            "origin": [
+              -8,
+              -8,
+              -8
+            ],
+            "size": [
+              8,
+              16,
+              16
+            ]
+          },
+          "minecraft:selection_box": {
+            "origin": [
+              -8,
+              -8,
+              -8
+            ],
+            "size": [
+              8,
+              16,
+              16
+            ]
+          }
+        }
+      }
+    ]
+  }
+}

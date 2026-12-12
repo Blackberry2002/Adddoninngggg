@@ -1,0 +1,24 @@
+{
+  "format_version": "1.12",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "chiselsandbits:chisel_gold"
+    },
+    "pattern": [
+      "M",
+      "S"
+    ],
+    "key": {
+      "M": {
+        "item": "minecraft:gold_ingot"
+      },
+      "S": {
+        "item": "minecraft:stick"
+      }
+    },
+    "result": {
+      "item": "chiselsandbits:chisel_gold",
+      "count": 1
+    }
+  }
+}
