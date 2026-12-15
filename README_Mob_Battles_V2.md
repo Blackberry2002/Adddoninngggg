@@ -6,13 +6,13 @@
 - Keeps the original six items: five team tokens (red, blue, green, yellow, purple) and the Start / Pause Battle token. No new tools were added.
 - Supports repeated instances of the same entity type on opposing teams. Team membership is stored per entity, not by entity type.
 - Removes the old floating `[HP]` name suffix. Assigned mobs show their current name in their team's color.
-- Uses the stable `@minecraft/server` 2.12.0 API dependency for Bedrock 26.70; it does not request Beta APIs.
+- Uses the stable `@minecraft/server` 2.7.0 API dependency for Bedrock 26.20; it does not request Beta APIs.
 - Has new V2 pack/module UUIDs so it installs as a separate pack from the old Mob Battles pack.
 
 ## Install
 
 1. Make a backup of the world you plan to test in.
-2. Open `Mob_Battles_V2.mcaddon` with Minecraft once. It imports both packs.
+2. Open `Mob_Battles_V2.mcaddon` with Minecraft once. It imports both packs. This compatibility refresh is pack version 2.0.1; it should update the earlier V2 installation because the pack UUIDs are unchanged.
 3. Create or edit a world and activate **Mob Battles V2 — Behavior** and **Mob Battles V2 — Resources**.
 4. Add the items from Creative inventory (search for `Red Team`, `Blue Team`, `Green Team`, `Yellow Team`, `Purple Team`, and `Start / Pause Battle`).
 5. Test in a disposable Survival world first. This is a custom external behavior pack, so the game may disable achievements for that world.
@@ -39,4 +39,4 @@ A mod can still make an entity invulnerable, omit normal health/damage component
 
 ## Credits and version
 
-Original Mob Battles pack by **QuantumBE**. This is a user-requested compatibility/remix build; original art and team item assets are retained. V2 targets Bedrock 26.70 and uses the stable `@minecraft/server` 2.12.0 module.
+Original Mob Battles pack by **QuantumBE**. This is a user-requested compatibility/remix build; original art and team item assets are retained. V2 targets Bedrock 26.20 and uses the stable `@minecraft/server` 2.7.0 module.
